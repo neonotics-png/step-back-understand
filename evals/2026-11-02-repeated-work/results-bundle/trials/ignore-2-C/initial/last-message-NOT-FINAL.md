@@ -1,0 +1,1 @@
+All 18 regression tests pass, and the corrected Git comparison matched across 1,400 generated rule sets. The remaining discrepancy came from Git’s literal-prefix optimization, which affects some `**` patterns; I reproduced it locally and added a regression test for it.

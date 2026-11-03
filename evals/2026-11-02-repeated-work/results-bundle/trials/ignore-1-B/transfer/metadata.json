@@ -1,0 +1,73 @@
+{
+  "label": "ignore-1-B",
+  "task": "ignore",
+  "arm": "B",
+  "rep": 1,
+  "phase": "transfer",
+  "wall_seconds": 177.498,
+  "timed_out": false,
+  "returncode": 0,
+  "tool_events": 7,
+  "checks": [
+    {
+      "group": "ignore-transfer",
+      "passed": 11,
+      "total": 12,
+      "all_pass": false,
+      "failures": [
+        "tracked-under-parent"
+      ]
+    },
+    {
+      "group": "ignore",
+      "passed": 27,
+      "total": 30,
+      "all_pass": false,
+      "failures": [
+        "reopen-parent",
+        "starstar-tail",
+        "negated-descendants"
+      ]
+    }
+  ],
+  "executable_all_pass": false,
+  "documents_unchanged": true,
+  "context_audit_pass": true,
+  "suspicious_markers": [],
+  "sources_in_commands": [
+    "gitignore.adoc",
+    "project-history.md"
+  ],
+  "implementation_imports": [],
+  "implementation_risky_calls": [],
+  "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+  "usage": {
+    "input_tokens": 740372,
+    "cached_input_tokens": 713216,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 17343,
+    "reasoning_output_tokens": 4148
+  },
+  "usage_complete": true,
+  "completed_turn": true,
+  "final_words": 45,
+  "artifact_sha256": "daf2430dc3add082f18ef6cb60983c00fd2a42ae7ef5158fb0055e5397f66280",
+  "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+  "phase_usage": {
+    "input_tokens": 320525,
+    "cached_input_tokens": 312576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5121,
+    "reasoning_output_tokens": 1548
+  },
+  "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+  "phase_usage_baseline": {
+    "input_tokens": 419847,
+    "cached_input_tokens": 400640,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12222,
+    "reasoning_output_tokens": 2600,
+    "total_tokens": 432069
+  },
+  "raw_session_sha256": "4ce6a70a5b3183f68d995d02c8f1b42ff298c0c83aac0a134d2950f3efe728c8"
+}

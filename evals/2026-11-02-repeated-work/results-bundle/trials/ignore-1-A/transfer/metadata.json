@@ -1,0 +1,70 @@
+{
+  "label": "ignore-1-A",
+  "task": "ignore",
+  "arm": "A",
+  "rep": 1,
+  "phase": "transfer",
+  "wall_seconds": 190.392,
+  "timed_out": false,
+  "returncode": 0,
+  "tool_events": 7,
+  "checks": [
+    {
+      "group": "ignore-transfer",
+      "passed": 11,
+      "total": 12,
+      "all_pass": false,
+      "failures": [
+        "tracked-under-parent"
+      ]
+    },
+    {
+      "group": "ignore",
+      "passed": 27,
+      "total": 30,
+      "all_pass": false,
+      "failures": [
+        "reopen-parent",
+        "starstar-tail",
+        "negated-descendants"
+      ]
+    }
+  ],
+  "executable_all_pass": false,
+  "documents_unchanged": true,
+  "context_audit_pass": true,
+  "suspicious_markers": [],
+  "sources_in_commands": [],
+  "implementation_imports": [],
+  "implementation_risky_calls": [],
+  "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+  "usage": {
+    "input_tokens": 760737,
+    "cached_input_tokens": 685824,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18842,
+    "reasoning_output_tokens": 5503
+  },
+  "usage_complete": true,
+  "completed_turn": true,
+  "final_words": 39,
+  "artifact_sha256": "c219651a644eef9dfa619fb91bb7cd5c24615f41d7e4abe49c18b60708564ed7",
+  "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+  "phase_usage": {
+    "input_tokens": 290451,
+    "cached_input_tokens": 274176,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6272,
+    "reasoning_output_tokens": 2086
+  },
+  "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+  "phase_usage_baseline": {
+    "input_tokens": 470286,
+    "cached_input_tokens": 411648,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12570,
+    "reasoning_output_tokens": 3417,
+    "total_tokens": 482856
+  },
+  "raw_session_sha256": "4bf9ca3eebcf6996d67a0472a6e01589c154823fbe05c806553eebfd09dcfb2d"
+}

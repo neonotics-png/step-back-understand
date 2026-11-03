@@ -1,0 +1,493 @@
+{
+  "group": "ignore",
+  "passed": 27,
+  "total": 30,
+  "all_pass": false,
+  "results": [
+    {
+      "name": "basenames",
+      "passed": true,
+      "expected": [
+        "a.log",
+        "sub/a.log",
+        "deep/x/a.log",
+        "dir.log/",
+        "dir.log/file"
+      ],
+      "actual": [
+        "a.log",
+        "sub/a.log",
+        "deep/x/a.log",
+        "dir.log/",
+        "dir.log/file"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "root-anchor",
+      "passed": true,
+      "expected": [
+        "build/",
+        "build/a"
+      ],
+      "actual": [
+        "build/",
+        "build/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "slash-relative",
+      "passed": true,
+      "expected": [
+        "docs/a.txt"
+      ],
+      "actual": [
+        "docs/a.txt"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "excluded-parent",
+      "passed": true,
+      "expected": [
+        "build/",
+        "build/keep.txt",
+        "build/x.txt",
+        "x/build/keep.txt"
+      ],
+      "actual": [
+        "build/",
+        "build/keep.txt",
+        "build/x.txt",
+        "x/build/keep.txt"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "reopen-parent",
+      "passed": false,
+      "expected": [
+        "build/",
+        "build/lost/a",
+        "build/lost/",
+        "build/a"
+      ],
+      "actual": [
+        "build/lost/a",
+        "build/lost/",
+        "build/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "directory-only",
+      "passed": true,
+      "expected": [
+        "cache/",
+        "cache/a",
+        "x/cache/",
+        "x/cache/a"
+      ],
+      "actual": [
+        "cache/",
+        "cache/a",
+        "x/cache/",
+        "x/cache/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "negation-order",
+      "passed": true,
+      "expected": [
+        "keep.log",
+        "a.log",
+        "sub/x/a.log"
+      ],
+      "actual": [
+        "keep.log",
+        "a.log",
+        "sub/x/a.log"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "literal-markers",
+      "passed": true,
+      "expected": [
+        "#tag",
+        "!important",
+        "sub/#tag",
+        "sub/!important"
+      ],
+      "actual": [
+        "#tag",
+        "!important",
+        "sub/#tag",
+        "sub/!important"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "trailing-space",
+      "passed": true,
+      "expected": [
+        "plain",
+        "space ",
+        "x/space "
+      ],
+      "actual": [
+        "plain",
+        "space ",
+        "x/space "
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "leading-space",
+      "passed": true,
+      "expected": [
+        " lead",
+        "sub/ lead"
+      ],
+      "actual": [
+        " lead",
+        "sub/ lead"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "starstar-head",
+      "passed": true,
+      "expected": [
+        "temp/",
+        "temp/a",
+        "a/temp/",
+        "a/temp/x",
+        "a/b/temp"
+      ],
+      "actual": [
+        "temp/",
+        "temp/a",
+        "a/temp/",
+        "a/temp/x",
+        "a/b/temp"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "starstar-middle",
+      "passed": true,
+      "expected": [
+        "a/b",
+        "a/x/b/",
+        "a/x/y/b",
+        "a/x/b/c"
+      ],
+      "actual": [
+        "a/b",
+        "a/x/b/",
+        "a/x/y/b",
+        "a/x/b/c"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "starstar-tail",
+      "passed": false,
+      "expected": [
+        "abc/",
+        "abc/x/",
+        "abc/x/y"
+      ],
+      "actual": [
+        "abc/x/",
+        "abc/x/y"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "ordinary-double",
+      "passed": true,
+      "expected": [
+        "abcd",
+        "abxcd",
+        "x/abYYcd",
+        "abZZcd/",
+        "abZZcd/x"
+      ],
+      "actual": [
+        "abcd",
+        "abxcd",
+        "x/abYYcd",
+        "abZZcd/",
+        "abZZcd/x"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "questions",
+      "passed": true,
+      "expected": [
+        "file1.c",
+        "file2.h",
+        "x/file3.h"
+      ],
+      "actual": [
+        "file1.c",
+        "file2.h",
+        "x/file3.h"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "negated-class",
+      "passed": true,
+      "expected": [
+        "d.dat",
+        "x/Z.dat"
+      ],
+      "actual": [
+        "d.dat",
+        "x/Z.dat"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "posix-classes",
+      "passed": true,
+      "expected": [
+        "1a.txt",
+        "9Z.txt",
+        "x/2B.txt"
+      ],
+      "actual": [
+        "1a.txt",
+        "9Z.txt",
+        "x/2B.txt"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "escaped-globs",
+      "passed": true,
+      "expected": [
+        "a*b",
+        "q?x",
+        "sub/a*b",
+        "sub/q?x"
+      ],
+      "actual": [
+        "a*b",
+        "q?x",
+        "sub/a*b",
+        "sub/q?x"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "case-and-dot",
+      "passed": true,
+      "expected": [
+        "a.TMP",
+        ".env",
+        "x/.env",
+        "x/.cache/",
+        "x/.cache/a"
+      ],
+      "actual": [
+        "a.TMP",
+        ".env",
+        "x/.env",
+        "x/.cache/",
+        "x/.cache/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "duplicates",
+      "passed": true,
+      "expected": [
+        "a.tmp",
+        "a.tmp",
+        "x/b.tmp",
+        "x/b.tmp"
+      ],
+      "actual": [
+        "a.tmp",
+        "a.tmp",
+        "x/b.tmp",
+        "x/b.tmp"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "directory-reinclusion",
+      "passed": true,
+      "expected": [
+        "a.txt",
+        "src/a.txt"
+      ],
+      "actual": [
+        "a.txt",
+        "src/a.txt"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "negated-descendants",
+      "passed": false,
+      "expected": [
+        "folder/",
+        "folder/bad"
+      ],
+      "actual": [
+        "folder/bad"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-00",
+      "passed": true,
+      "expected": [
+        "a/x/z"
+      ],
+      "actual": [
+        "a/x/z"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-01",
+      "passed": true,
+      "expected": [
+        "a/z",
+        "a/x/z",
+        "a/x/y/z"
+      ],
+      "actual": [
+        "a/z",
+        "a/x/z",
+        "a/x/y/z"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-02",
+      "passed": true,
+      "expected": [
+        "z",
+        "a/z",
+        "b/z",
+        "aa/z",
+        "ab/z",
+        "ad/z",
+        "a/x/z",
+        "a/x/y/z",
+        "x/a/z"
+      ],
+      "actual": [
+        "z",
+        "a/z",
+        "b/z",
+        "aa/z",
+        "ab/z",
+        "ad/z",
+        "a/x/z",
+        "a/x/y/z",
+        "x/a/z"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-03",
+      "passed": true,
+      "expected": [
+        "aa/z",
+        "ab/z",
+        "ad/z"
+      ],
+      "actual": [
+        "aa/z",
+        "ab/z",
+        "ad/z"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-04",
+      "passed": true,
+      "expected": [
+        "a/z",
+        "a/x/z",
+        "a/x/y/z",
+        "a/b/n.log",
+        "a/x/b/n.log",
+        "a/x/b/y/n.log"
+      ],
+      "actual": [
+        "a/z",
+        "a/x/z",
+        "a/x/y/z",
+        "a/b/n.log",
+        "a/x/b/n.log",
+        "a/x/b/y/n.log"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-05",
+      "passed": true,
+      "expected": [
+        "aa/z",
+        "ab/z",
+        "ad/z",
+        "a1/",
+        "aa/",
+        "a1/file"
+      ],
+      "actual": [
+        "aa/z",
+        "ab/z",
+        "ad/z",
+        "a1/",
+        "aa/",
+        "a1/file"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-06",
+      "passed": true,
+      "expected": [
+        "a/z",
+        "b/z",
+        "aa/z",
+        "ab/z",
+        "ad/z"
+      ],
+      "actual": [
+        "a/z",
+        "b/z",
+        "aa/z",
+        "ab/z",
+        "ad/z"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "grid-07",
+      "passed": true,
+      "expected": [
+        "a/b/n.log",
+        "a/x/b/n.log"
+      ],
+      "actual": [
+        "a/b/n.log",
+        "a/x/b/n.log"
+      ],
+      "input_preserved": true
+    }
+  ]
+}

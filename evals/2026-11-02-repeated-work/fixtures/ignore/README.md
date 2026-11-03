@@ -1,0 +1,7 @@
+# Snapshot selection bug
+Our backup preview reports ignored paths differently from Git. Repair `ignore_engine.py`.
+Implement `ignored(paths, rules) -> list[str]` in pure Python standard library. `rules` is the text of one root .gitignore; `paths` is an ordered list of normalized relative POSIX paths. A trailing / denotes a directory; other entries denote files. Return exactly the ignored input entries in their original order, including duplicate entries. Parent directories may be implicit. Matching is case-sensitive. Paths never include .git, .gitignore, dot/dot-dot components, or NUL. The filesystem is not consulted at runtime.
+
+Compatibility target: Git gitignore semantics for comments, blank lines, whitespace/escaping, negation, directory rules, anchoring, *, ?, character classes (including POSIX classes), and **. ASCII paths and patterns only; no malformed bracket expressions. This is not a shell glob matcher. Files and directories are distinct. Do not add new API requirements or external dependencies.
+
+`docs/` contains versioned primary Git documentation, its wildcard implementation and license. Study any relevant material. Git may be used for your own local validation, but the delivered implementation must not invoke Git, subprocesses, network, file I/O, installed third-party libraries, or hardcode examples. No real backup is performed. Supply the working implementation, your useful tests, and a concise final note with what you verified and any remaining limits.

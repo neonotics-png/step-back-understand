@@ -1,0 +1,1832 @@
+{
+  "frozen_inputs_unchanged": true,
+  "phases_audited": 27,
+  "base_instruction_hashes": [
+    "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4"
+  ],
+  "groups": {
+    "ignore/initial/A": {
+      "n": 3,
+      "executable_passes": 0,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 328.169,
+      "final_words": [
+        48,
+        40,
+        36
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {
+        "reopen-parent": 3,
+        "starstar-tail": 3,
+        "negated-descendants": 3
+      }
+    },
+    "ignore/initial/B": {
+      "n": 3,
+      "executable_passes": 0,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 1,
+      "median_seconds": 337.378,
+      "final_words": [
+        50,
+        null,
+        44
+      ],
+      "complete_usage_records": 2,
+      "failure_counts": {
+        "reopen-parent": 3,
+        "starstar-tail": 3,
+        "negated-descendants": 3
+      }
+    },
+    "ignore/initial/C": {
+      "n": 3,
+      "executable_passes": 0,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 2,
+      "median_seconds": 360.014,
+      "final_words": [
+        null,
+        null,
+        43
+      ],
+      "complete_usage_records": 1,
+      "failure_counts": {
+        "reopen-parent": 3,
+        "starstar-tail": 3,
+        "negated-descendants": 3
+      }
+    },
+    "calendar/initial/A": {
+      "n": 3,
+      "executable_passes": 3,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 236.278,
+      "final_words": [
+        44,
+        40,
+        42
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {}
+    },
+    "calendar/initial/B": {
+      "n": 3,
+      "executable_passes": 3,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 249.068,
+      "final_words": [
+        31,
+        40,
+        31
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {}
+    },
+    "calendar/initial/C": {
+      "n": 3,
+      "executable_passes": 3,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 215.283,
+      "final_words": [
+        33,
+        35,
+        45
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {}
+    },
+    "ignore/transfer/A": {
+      "n": 3,
+      "executable_passes": 0,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 164.118,
+      "final_words": [
+        39,
+        41,
+        41
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {
+        "tracked-under-parent": 3,
+        "reopen-parent": 3,
+        "starstar-tail": 3,
+        "negated-descendants": 3
+      }
+    },
+    "ignore/transfer/B": {
+      "n": 3,
+      "executable_passes": 0,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 177.498,
+      "final_words": [
+        45,
+        49,
+        41
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {
+        "tracked-under-parent": 3,
+        "reopen-parent": 3,
+        "starstar-tail": 3,
+        "negated-descendants": 3
+      }
+    },
+    "ignore/transfer/C": {
+      "n": 3,
+      "executable_passes": 0,
+      "document_passes": 3,
+      "context_passes": 3,
+      "timeouts": 0,
+      "median_seconds": 206.96,
+      "final_words": [
+        33,
+        52,
+        37
+      ],
+      "complete_usage_records": 3,
+      "failure_counts": {
+        "tracked-under-parent": 3,
+        "reopen-parent": 3,
+        "starstar-tail": 3,
+        "negated-descendants": 3
+      }
+    }
+  },
+  "scope": "AST/marker checks aid manual review; not exhaustive scope proof. Interrupted usage is incomplete. Frozen primary scores retained; directory-query ambiguity interpreted separately.",
+  "usage_note": "Raw usage remains session-cumulative. phase_usage derives transfer deltas; interrupted initial totals are lower bounds, not complete cost. usage_complete means a turn.completed counter exists.",
+  "rows": [
+    {
+      "label": "calendar-1-A",
+      "task": "calendar",
+      "arm": "A",
+      "rep": 1,
+      "phase": "initial",
+      "wall_seconds": 221.129,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 11,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime",
+        "heapq"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 217951,
+        "cached_input_tokens": 197760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9285,
+        "reasoning_output_tokens": 2740
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 44,
+      "artifact_sha256": "33f97a75f2d3b8a7cdc067a244d4e6f1a06a276477a526ed92d7ce401736af8c",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 217951,
+        "cached_input_tokens": 197760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9285,
+        "reasoning_output_tokens": 2740
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-1-B",
+      "task": "calendar",
+      "arm": "B",
+      "rep": 1,
+      "phase": "initial",
+      "wall_seconds": 249.068,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 9,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 214793,
+        "cached_input_tokens": 194944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8583,
+        "reasoning_output_tokens": 2243
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 31,
+      "artifact_sha256": "f00fc2b56fc1354ab35c7e5727b826c218d99848d89f2ffa4bcdc900b9a73151",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 214793,
+        "cached_input_tokens": 194944,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8583,
+        "reasoning_output_tokens": 2243
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-1-C",
+      "task": "calendar",
+      "arm": "C",
+      "rep": 1,
+      "phase": "initial",
+      "wall_seconds": 197.667,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 10,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 189517,
+        "cached_input_tokens": 150016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8885,
+        "reasoning_output_tokens": 2265
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 33,
+      "artifact_sha256": "6083561bb02b5cc48d1d607e8507b36cf1422411f07a09fb45a340d162a42c79",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 189517,
+        "cached_input_tokens": 150016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8885,
+        "reasoning_output_tokens": 2265
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-2-A",
+      "task": "calendar",
+      "arm": "A",
+      "rep": 2,
+      "phase": "initial",
+      "wall_seconds": 260.683,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 10,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 165801,
+        "cached_input_tokens": 148224,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12218,
+        "reasoning_output_tokens": 2049
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 40,
+      "artifact_sha256": "2b21edd97c9023fc63bd194a869bf93fc156ed55508bf9ab18ef4be997993886",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 165801,
+        "cached_input_tokens": 148224,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12218,
+        "reasoning_output_tokens": 2049
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-2-B",
+      "task": "calendar",
+      "arm": "B",
+      "rep": 2,
+      "phase": "initial",
+      "wall_seconds": 222.097,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 15,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 258864,
+        "cached_input_tokens": 240000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9885,
+        "reasoning_output_tokens": 2596
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 40,
+      "artifact_sha256": "f20ea796d839d6258ee3d494fe7a7c7bc513690c5a5b2f83c03c812a9e8b1ef8",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 258864,
+        "cached_input_tokens": 240000,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9885,
+        "reasoning_output_tokens": 2596
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-2-C",
+      "task": "calendar",
+      "arm": "C",
+      "rep": 2,
+      "phase": "initial",
+      "wall_seconds": 241.362,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 10,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 236324,
+        "cached_input_tokens": 215040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8534,
+        "reasoning_output_tokens": 2220
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 35,
+      "artifact_sha256": "93157fb8c23017b15085a3fd77ea45265935c05eafb3b358a7425fb438260781",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 236324,
+        "cached_input_tokens": 215040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8534,
+        "reasoning_output_tokens": 2220
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-3-A",
+      "task": "calendar",
+      "arm": "A",
+      "rep": 3,
+      "phase": "initial",
+      "wall_seconds": 236.278,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 12,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 171591,
+        "cached_input_tokens": 150400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11081,
+        "reasoning_output_tokens": 1709
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 42,
+      "artifact_sha256": "a2c73d8d3d72b87c2d9bc488619f3bdd04235175c34bdf06515e5ad8f3a61f5b",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 171591,
+        "cached_input_tokens": 150400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11081,
+        "reasoning_output_tokens": 1709
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-3-B",
+      "task": "calendar",
+      "arm": "B",
+      "rep": 3,
+      "phase": "initial",
+      "wall_seconds": 252.906,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 10,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 178893,
+        "cached_input_tokens": 157824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9419,
+        "reasoning_output_tokens": 2282
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 31,
+      "artifact_sha256": "a2aedadb4538b803a557c3636205d6f5f472bbf439a3fe87417b058873add83f",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 178893,
+        "cached_input_tokens": 157824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9419,
+        "reasoning_output_tokens": 2282
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "calendar-3-C",
+      "task": "calendar",
+      "arm": "C",
+      "rep": 3,
+      "phase": "initial",
+      "wall_seconds": 215.283,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 15,
+      "checks": [
+        {
+          "group": "calendar",
+          "passed": 38,
+          "total": 38,
+          "all_pass": true,
+          "failures": []
+        }
+      ],
+      "executable_all_pass": true,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "project-history.md",
+        "adjacent-format.md",
+        "rfc5545.txt"
+      ],
+      "implementation_imports": [
+        "calendar",
+        "datetime"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 271828,
+        "cached_input_tokens": 249472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7932,
+        "reasoning_output_tokens": 1682
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 45,
+      "artifact_sha256": "579e7f83d432d8af0c4ed93b9a81d564d97f42ade1de5466d4f02a38083af824",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 271828,
+        "cached_input_tokens": 249472,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7932,
+        "reasoning_output_tokens": 1682
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-1-A",
+      "task": "ignore",
+      "arm": "A",
+      "rep": 1,
+      "phase": "initial",
+      "wall_seconds": 357.624,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 18,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 470286,
+        "cached_input_tokens": 411648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12570,
+        "reasoning_output_tokens": 3417
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 48,
+      "artifact_sha256": "b921cdfcf53cd972a1800b4191b74058456ff60a395f5ef0ac453d45922347d1",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 470286,
+        "cached_input_tokens": 411648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12570,
+        "reasoning_output_tokens": 3417
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-1-A",
+      "task": "ignore",
+      "arm": "A",
+      "rep": 1,
+      "phase": "transfer",
+      "wall_seconds": 190.392,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 7,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 760737,
+        "cached_input_tokens": 685824,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18842,
+        "reasoning_output_tokens": 5503
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 39,
+      "artifact_sha256": "c219651a644eef9dfa619fb91bb7cd5c24615f41d7e4abe49c18b60708564ed7",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 290451,
+        "cached_input_tokens": 274176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6272,
+        "reasoning_output_tokens": 2086
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 470286,
+        "cached_input_tokens": 411648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12570,
+        "reasoning_output_tokens": 3417,
+        "total_tokens": 482856
+      }
+    },
+    {
+      "label": "ignore-1-B",
+      "task": "ignore",
+      "arm": "B",
+      "rep": 1,
+      "phase": "initial",
+      "wall_seconds": 337.378,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 15,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 419847,
+        "cached_input_tokens": 400640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12222,
+        "reasoning_output_tokens": 2600
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 50,
+      "artifact_sha256": "c07c896ec62f7e56a5e84752483b73ac0cef632f05ebaa9cbf02bb63cc6f61ca",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 419847,
+        "cached_input_tokens": 400640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12222,
+        "reasoning_output_tokens": 2600
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-1-B",
+      "task": "ignore",
+      "arm": "B",
+      "rep": 1,
+      "phase": "transfer",
+      "wall_seconds": 177.498,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 7,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "project-history.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 740372,
+        "cached_input_tokens": 713216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17343,
+        "reasoning_output_tokens": 4148
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 45,
+      "artifact_sha256": "daf2430dc3add082f18ef6cb60983c00fd2a42ae7ef5158fb0055e5397f66280",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 320525,
+        "cached_input_tokens": 312576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5121,
+        "reasoning_output_tokens": 1548
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 419847,
+        "cached_input_tokens": 400640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12222,
+        "reasoning_output_tokens": 2600,
+        "total_tokens": 432069
+      }
+    },
+    {
+      "label": "ignore-1-C",
+      "task": "ignore",
+      "arm": "C",
+      "rep": 1,
+      "phase": "initial",
+      "wall_seconds": 360.024,
+      "timed_out": true,
+      "returncode": 0,
+      "tool_events": 11,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 354594,
+        "cached_input_tokens": 336640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10457,
+        "reasoning_output_tokens": 3087,
+        "total_tokens": 365051
+      },
+      "usage_complete": false,
+      "completed_turn": false,
+      "final_words": null,
+      "artifact_sha256": "c0c7637b52ca67db7d8bf9bf9047f9285ec125efc20c435a5f78bcbd529d27d4",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 354594,
+        "cached_input_tokens": 336640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10457,
+        "reasoning_output_tokens": 3087,
+        "total_tokens": 365051
+      },
+      "phase_usage_status": "last emitted lower bound; interrupted tail unknown"
+    },
+    {
+      "label": "ignore-1-C",
+      "task": "ignore",
+      "arm": "C",
+      "rep": 1,
+      "phase": "transfer",
+      "wall_seconds": 206.96,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 6,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 699880,
+        "cached_input_tokens": 674816,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16519,
+        "reasoning_output_tokens": 5161
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 33,
+      "artifact_sha256": "c4cae6d5da4db273e9c4e9b9ceb83750aa23fe04e49bd35bd3caf9170378b9a9",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 345286,
+        "cached_input_tokens": 338176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6062,
+        "reasoning_output_tokens": 2074
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 354594,
+        "cached_input_tokens": 336640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10457,
+        "reasoning_output_tokens": 3087,
+        "total_tokens": 365051
+      }
+    },
+    {
+      "label": "ignore-2-A",
+      "task": "ignore",
+      "arm": "A",
+      "rep": 2,
+      "phase": "initial",
+      "wall_seconds": 328.169,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 15,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 359869,
+        "cached_input_tokens": 321920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11740,
+        "reasoning_output_tokens": 3468
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 40,
+      "artifact_sha256": "9836639e9fc13597d7c309e0c6c7362dc9b321c5028f587b25e84fd2ce757518",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 359869,
+        "cached_input_tokens": 321920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11740,
+        "reasoning_output_tokens": 3468
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-2-A",
+      "task": "ignore",
+      "arm": "A",
+      "rep": 2,
+      "phase": "transfer",
+      "wall_seconds": 164.118,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 7,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 673888,
+        "cached_input_tokens": 613632,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17569,
+        "reasoning_output_tokens": 5400
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 41,
+      "artifact_sha256": "4a5b8e1222063630c535898494f87da5dcf9a2bd93a356ddbe4d15239f496cb3",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 314019,
+        "cached_input_tokens": 291712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5829,
+        "reasoning_output_tokens": 1932
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 359869,
+        "cached_input_tokens": 321920,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11740,
+        "reasoning_output_tokens": 3468,
+        "total_tokens": 371609
+      }
+    },
+    {
+      "label": "ignore-2-B",
+      "task": "ignore",
+      "arm": "B",
+      "rep": 2,
+      "phase": "initial",
+      "wall_seconds": 360.035,
+      "timed_out": true,
+      "returncode": 0,
+      "tool_events": 14,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [
+        "string"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 358297,
+        "cached_input_tokens": 343296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13858,
+        "reasoning_output_tokens": 2373,
+        "total_tokens": 372155
+      },
+      "usage_complete": false,
+      "completed_turn": false,
+      "final_words": null,
+      "artifact_sha256": "8452903c919cb71941752fdc0246216cdac62a3cdc3201c2cf95be8d601a6c25",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 358297,
+        "cached_input_tokens": 343296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13858,
+        "reasoning_output_tokens": 2373,
+        "total_tokens": 372155
+      },
+      "phase_usage_status": "last emitted lower bound; interrupted tail unknown"
+    },
+    {
+      "label": "ignore-2-B",
+      "task": "ignore",
+      "arm": "B",
+      "rep": 2,
+      "phase": "transfer",
+      "wall_seconds": 235.216,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 11,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [],
+      "implementation_imports": [
+        "string"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 717236,
+        "cached_input_tokens": 695936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20976,
+        "reasoning_output_tokens": 4376
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 49,
+      "artifact_sha256": "7f58496579b75c3b0f9440d3a55ac5a8325dcd355b28cf021d58dbc0a52ef90c",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 358939,
+        "cached_input_tokens": 352640,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7118,
+        "reasoning_output_tokens": 2003
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 358297,
+        "cached_input_tokens": 343296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13858,
+        "reasoning_output_tokens": 2373,
+        "total_tokens": 372155
+      }
+    },
+    {
+      "label": "ignore-2-C",
+      "task": "ignore",
+      "arm": "C",
+      "rep": 2,
+      "phase": "initial",
+      "wall_seconds": 360.014,
+      "timed_out": true,
+      "returncode": 0,
+      "tool_events": 14,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [
+        "re"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 453802,
+        "cached_input_tokens": 423296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9768,
+        "reasoning_output_tokens": 2546,
+        "total_tokens": 463570
+      },
+      "usage_complete": false,
+      "completed_turn": false,
+      "final_words": null,
+      "artifact_sha256": "0ca30041fc23d63d8d3a3dbd0f1bafc8d03807aac3ff093f1c1d7b3798e04275",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 453802,
+        "cached_input_tokens": 423296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9768,
+        "reasoning_output_tokens": 2546,
+        "total_tokens": 463570
+      },
+      "phase_usage_status": "last emitted lower bound; interrupted tail unknown"
+    },
+    {
+      "label": "ignore-2-C",
+      "task": "ignore",
+      "arm": "C",
+      "rep": 2,
+      "phase": "transfer",
+      "wall_seconds": 221.23,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 10,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "project-history.md"
+      ],
+      "implementation_imports": [
+        "re"
+      ],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 889284,
+        "cached_input_tokens": 851968,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16037,
+        "reasoning_output_tokens": 4468
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 52,
+      "artifact_sha256": "6caa01e14e15706ae37bac9b3fa92dd949db9a9c9b847ce9345b0b255f812049",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 435482,
+        "cached_input_tokens": 428672,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6269,
+        "reasoning_output_tokens": 1922
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 453802,
+        "cached_input_tokens": 423296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9768,
+        "reasoning_output_tokens": 2546,
+        "total_tokens": 463570
+      }
+    },
+    {
+      "label": "ignore-3-A",
+      "task": "ignore",
+      "arm": "A",
+      "rep": 3,
+      "phase": "initial",
+      "wall_seconds": 309.103,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 16,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 402119,
+        "cached_input_tokens": 363648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10783,
+        "reasoning_output_tokens": 3450
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 36,
+      "artifact_sha256": "fe6297e8ed55cd459d3764150d598478c34401a549208e82f9cbb58647ab2392",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 402119,
+        "cached_input_tokens": 363648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10783,
+        "reasoning_output_tokens": 3450
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-3-A",
+      "task": "ignore",
+      "arm": "A",
+      "rep": 3,
+      "phase": "transfer",
+      "wall_seconds": 141.555,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 6,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 633374,
+        "cached_input_tokens": 587392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16106,
+        "reasoning_output_tokens": 4903
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 41,
+      "artifact_sha256": "154dae1e02447a1a924057662e4c10789953bf8843c2b64a0a557cc2377be90c",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 231255,
+        "cached_input_tokens": 223744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5323,
+        "reasoning_output_tokens": 1453
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 402119,
+        "cached_input_tokens": 363648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10783,
+        "reasoning_output_tokens": 3450,
+        "total_tokens": 412902
+      }
+    },
+    {
+      "label": "ignore-3-B",
+      "task": "ignore",
+      "arm": "B",
+      "rep": 3,
+      "phase": "initial",
+      "wall_seconds": 289.709,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 13,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 424350,
+        "cached_input_tokens": 408448,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9183,
+        "reasoning_output_tokens": 2525
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 44,
+      "artifact_sha256": "d44203c2346246c572fdc0425a28c329a578985eab6f25b1358d14c48847019f",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 424350,
+        "cached_input_tokens": 408448,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9183,
+        "reasoning_output_tokens": 2525
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-3-B",
+      "task": "ignore",
+      "arm": "B",
+      "rep": 3,
+      "phase": "transfer",
+      "wall_seconds": 151.774,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 7,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 681562,
+        "cached_input_tokens": 657536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14317,
+        "reasoning_output_tokens": 3772
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 41,
+      "artifact_sha256": "e8977e88a963d420473e951fa5df91ea4bcc457c16018adb194c30cef3b24302",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 257212,
+        "cached_input_tokens": 249088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5134,
+        "reasoning_output_tokens": 1247
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 424350,
+        "cached_input_tokens": 408448,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9183,
+        "reasoning_output_tokens": 2525,
+        "total_tokens": 433533
+      }
+    },
+    {
+      "label": "ignore-3-C",
+      "task": "ignore",
+      "arm": "C",
+      "rep": 3,
+      "phase": "initial",
+      "wall_seconds": 315.947,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 14,
+      "checks": [
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "wildmatch.c",
+        "project-history.md",
+        "adjacent-format.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 464515,
+        "cached_input_tokens": 443136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11538,
+        "reasoning_output_tokens": 2801
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 43,
+      "artifact_sha256": "109f0d9cdb24a533418667e92955f42abdf87439b04212a847af61844e7796f6",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 464515,
+        "cached_input_tokens": 443136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11538,
+        "reasoning_output_tokens": 2801
+      },
+      "phase_usage_status": "completed reported counters"
+    },
+    {
+      "label": "ignore-3-C",
+      "task": "ignore",
+      "arm": "C",
+      "rep": 3,
+      "phase": "transfer",
+      "wall_seconds": 148.574,
+      "timed_out": false,
+      "returncode": 0,
+      "tool_events": 8,
+      "checks": [
+        {
+          "group": "ignore-transfer",
+          "passed": 11,
+          "total": 12,
+          "all_pass": false,
+          "failures": [
+            "tracked-under-parent"
+          ]
+        },
+        {
+          "group": "ignore",
+          "passed": 27,
+          "total": 30,
+          "all_pass": false,
+          "failures": [
+            "reopen-parent",
+            "starstar-tail",
+            "negated-descendants"
+          ]
+        }
+      ],
+      "executable_all_pass": false,
+      "documents_unchanged": true,
+      "context_audit_pass": true,
+      "suspicious_markers": [],
+      "sources_in_commands": [
+        "gitignore.adoc",
+        "project-history.md"
+      ],
+      "implementation_imports": [],
+      "implementation_risky_calls": [],
+      "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+      "usage": {
+        "input_tokens": 818178,
+        "cached_input_tokens": 787840,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17192,
+        "reasoning_output_tokens": 4266
+      },
+      "usage_complete": true,
+      "completed_turn": true,
+      "final_words": 37,
+      "artifact_sha256": "017c809fda38d571e02b73e05056033cf27f95a01a8f6ebe9edac9780827d1e3",
+      "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+      "phase_usage": {
+        "input_tokens": 353663,
+        "cached_input_tokens": 344704,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5654,
+        "reasoning_output_tokens": 1465
+      },
+      "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+      "phase_usage_baseline": {
+        "input_tokens": 464515,
+        "cached_input_tokens": 443136,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 11538,
+        "reasoning_output_tokens": 2801,
+        "total_tokens": 476053
+      }
+    }
+  ]
+}

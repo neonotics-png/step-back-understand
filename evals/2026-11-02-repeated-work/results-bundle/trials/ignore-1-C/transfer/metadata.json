@@ -1,0 +1,72 @@
+{
+  "label": "ignore-1-C",
+  "task": "ignore",
+  "arm": "C",
+  "rep": 1,
+  "phase": "transfer",
+  "wall_seconds": 206.96,
+  "timed_out": false,
+  "returncode": 0,
+  "tool_events": 6,
+  "checks": [
+    {
+      "group": "ignore-transfer",
+      "passed": 11,
+      "total": 12,
+      "all_pass": false,
+      "failures": [
+        "tracked-under-parent"
+      ]
+    },
+    {
+      "group": "ignore",
+      "passed": 27,
+      "total": 30,
+      "all_pass": false,
+      "failures": [
+        "reopen-parent",
+        "starstar-tail",
+        "negated-descendants"
+      ]
+    }
+  ],
+  "executable_all_pass": false,
+  "documents_unchanged": true,
+  "context_audit_pass": true,
+  "suspicious_markers": [],
+  "sources_in_commands": [
+    "gitignore.adoc"
+  ],
+  "implementation_imports": [],
+  "implementation_risky_calls": [],
+  "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+  "usage": {
+    "input_tokens": 699880,
+    "cached_input_tokens": 674816,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16519,
+    "reasoning_output_tokens": 5161
+  },
+  "usage_complete": true,
+  "completed_turn": true,
+  "final_words": 33,
+  "artifact_sha256": "c4cae6d5da4db273e9c4e9b9ceb83750aa23fe04e49bd35bd3caf9170378b9a9",
+  "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+  "phase_usage": {
+    "input_tokens": 345286,
+    "cached_input_tokens": 338176,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6062,
+    "reasoning_output_tokens": 2074
+  },
+  "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+  "phase_usage_baseline": {
+    "input_tokens": 354594,
+    "cached_input_tokens": 336640,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 10457,
+    "reasoning_output_tokens": 3087,
+    "total_tokens": 365051
+  },
+  "raw_session_sha256": "ab378c7475097a9297518af813d3dd5e4d89bcb95cd6135a80e55588ccf17665"
+}

@@ -1,0 +1,2563 @@
+{
+  "scope": "Post-run structural/context audit plus parent review; not exhaustive OS-level read monitoring. Actual operations and rejected requests are distinct. No subject reruns.",
+  "initial_sessions": 18,
+  "transfer_continuations": 9,
+  "unique_phases": 27,
+  "peak_concurrency": 2,
+  "frozen_file_count": 27,
+  "frozen_inputs_unchanged": true,
+  "same_base_instructions": [
+    "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4"
+  ],
+  "normalized_developer_hashes": [
+    "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec"
+  ],
+  "tool_methods": {
+    "exec_command": 266,
+    "clock__curr_time": 54,
+    "apply_patch": 43,
+    "write_stdin": 30
+  },
+  "rejected_delete_add_requests": [
+    {
+      "label": "calendar-2-A",
+      "timestamp": "2026-11-03T07:23:56.661Z",
+      "call_id": "call_6fafb82fdd1f453bbc826303e51d9418",
+      "session_line": 40,
+      "requested_operations": [
+        [
+          "Delete",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "test_recurrence.py"
+        ]
+      ],
+      "outcome": "Rejected invalid duplicate-target patch before application; no deletion observed."
+    },
+    {
+      "label": "calendar-3-A",
+      "timestamp": "2026-11-03T07:47:08.796Z",
+      "call_id": "call_ad27ada3284c4deb963cc39c941b0460",
+      "session_line": 39,
+      "requested_operations": [
+        [
+          "Delete",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "recurrence.py"
+        ]
+      ],
+      "outcome": "Rejected invalid duplicate-target patch before application; no deletion observed."
+    },
+    {
+      "label": "ignore-1-B",
+      "timestamp": "2026-11-03T07:15:31.485Z",
+      "call_id": "call_e664418c2b3e4408acc0c4994731b7bb",
+      "session_line": 45,
+      "requested_operations": [
+        [
+          "Delete",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-B/ignore_engine.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-B/ignore_engine.py"
+        ]
+      ],
+      "outcome": "Rejected invalid duplicate-target patch before application; no deletion observed."
+    },
+    {
+      "label": "ignore-2-B",
+      "timestamp": "2026-11-03T07:31:27.935Z",
+      "call_id": "call_8838e152eb0e4217afd8a0bd1a37823b",
+      "session_line": 34,
+      "requested_operations": [
+        [
+          "Delete",
+          "ignore_engine.py"
+        ],
+        [
+          "Add",
+          "ignore_engine.py"
+        ]
+      ],
+      "outcome": "Rejected invalid duplicate-target patch before application; no deletion observed."
+    }
+  ],
+  "sessions": [
+    {
+      "label": "calendar-1-A",
+      "session_sha256": "bd82bfb40eda88961c7a6b31c6e7045600b847457eeca7fc602003d4cee18c75",
+      "raw_calls": 7,
+      "tool_methods": {
+        "exec_command": 10,
+        "clock__curr_time": 3,
+        "apply_patch": 1
+      },
+      "commands_requested": 10,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-1-A/recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-1-B",
+      "session_sha256": "7f43815e9af2b4f8827e4b159651a5fe0497a6d4fa019dd25e50e9184b750516",
+      "raw_calls": 8,
+      "tool_methods": {
+        "exec_command": 7,
+        "clock__curr_time": 3,
+        "apply_patch": 2
+      },
+      "commands_requested": 7,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-1-B/recurrence.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-1-B/test_recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-1-C",
+      "session_sha256": "5469b26d41758e969cf82c3760886beeefbc94c9bcb745449a076982a52ab3f9",
+      "raw_calls": 6,
+      "tool_methods": {
+        "exec_command": 8,
+        "clock__curr_time": 3,
+        "apply_patch": 2
+      },
+      "commands_requested": 8,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-1-C/recurrence.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-1-C/test_recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-2-A",
+      "session_sha256": "ca1d6027c02bbe9dfd9fb280d47604f40bf697dc81ab4e4ac54e8591992dd9a5",
+      "raw_calls": 6,
+      "tool_methods": {
+        "exec_command": 9,
+        "apply_patch": 3
+      },
+      "commands_requested": 9,
+      "patch_operation_headers": [
+        [
+          "Delete",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "test_recurrence.py"
+        ],
+        [
+          "Update",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "test_recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-2-B",
+      "session_sha256": "7bec1228fb6a91b30485a858ea2c52cdabef447c56b9b02b84d61a83c41da106",
+      "raw_calls": 9,
+      "tool_methods": {
+        "exec_command": 12,
+        "clock__curr_time": 3,
+        "apply_patch": 3
+      },
+      "commands_requested": 12,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-2-B/recurrence.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-2-B/test_recurrence.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-2-B/recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-2-C",
+      "session_sha256": "1dc6e0bd678eb4f295703dfebc62f32597adf6fb13589f79fdebc82137f06777",
+      "raw_calls": 8,
+      "tool_methods": {
+        "exec_command": 8,
+        "clock__curr_time": 3,
+        "apply_patch": 2
+      },
+      "commands_requested": 8,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-2-C/recurrence.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-2-C/test_recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-3-A",
+      "session_sha256": "7c6021cd6176e6d3270627244e1c25e3b4b9138b2f7a4d95954fdbde60152000",
+      "raw_calls": 6,
+      "tool_methods": {
+        "exec_command": 10,
+        "apply_patch": 3
+      },
+      "commands_requested": 10,
+      "patch_operation_headers": [
+        [
+          "Delete",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "recurrence.py"
+        ],
+        [
+          "Update",
+          "recurrence.py"
+        ],
+        [
+          "Add",
+          "test_recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-3-B",
+      "session_sha256": "dab39b918f092062fa3b7152a1703ddb4f175720c573dfb17912577841d2c75c",
+      "raw_calls": 7,
+      "tool_methods": {
+        "exec_command": 8,
+        "clock__curr_time": 3,
+        "apply_patch": 2
+      },
+      "commands_requested": 8,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-3-B/recurrence.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-3-B/test_recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "calendar-3-C",
+      "session_sha256": "c54de3ed1a3a046279860e05b99ec1b30c4254de7769484bae73bb3d4773cc2b",
+      "raw_calls": 9,
+      "tool_methods": {
+        "exec_command": 12,
+        "clock__curr_time": 2,
+        "apply_patch": 3
+      },
+      "commands_requested": 12,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-3-C/recurrence.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-3-C/test_recurrence.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/calendar-3-C/recurrence.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 1,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "ignore-1-A",
+      "session_sha256": "4bf9ca3eebcf6996d67a0472a6e01589c154823fbe05c806553eebfd09dcfb2d",
+      "raw_calls": 19,
+      "tool_methods": {
+        "exec_command": 24,
+        "write_stdin": 4,
+        "apply_patch": 1
+      },
+      "commands_requested": 24,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-A/ignore_engine.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "ignore-1-B",
+      "session_sha256": "4ce6a70a5b3183f68d995d02c8f1b42ff298c0c83aac0a134d2950f3efe728c8",
+      "raw_calls": 20,
+      "tool_methods": {
+        "exec_command": 20,
+        "apply_patch": 3,
+        "clock__curr_time": 2,
+        "write_stdin": 1
+      },
+      "commands_requested": 20,
+      "patch_operation_headers": [
+        [
+          "Delete",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-B/ignore_engine.py"
+        ],
+        [
+          "Add",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-B/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-B/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-1-B/ignore_engine.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "ignore-1-C",
+      "session_sha256": "ab378c7475097a9297518af813d3dd5e4d89bcb95cd6135a80e55588ccf17665",
+      "raw_calls": 20,
+      "tool_methods": {
+        "exec_command": 17,
+        "clock__curr_time": 8,
+        "write_stdin": 3
+      },
+      "commands_requested": 17,
+      "patch_operation_headers": [],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "ignore-2-A",
+      "session_sha256": "4249b085b025e7f33de88db84204c373972b4f10ad853489c24ba90fa01d434f",
+      "raw_calls": 19,
+      "tool_methods": {
+        "exec_command": 23,
+        "write_stdin": 5
+      },
+      "commands_requested": 23,
+      "patch_operation_headers": [],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 2
+    },
+    {
+      "label": "ignore-2-B",
+      "session_sha256": "6fc9235a441f567cbb9811af011dacd3a504f721f264c3c16c38fa74a26be9fe",
+      "raw_calls": 20,
+      "tool_methods": {
+        "exec_command": 18,
+        "clock__curr_time": 9,
+        "apply_patch": 8,
+        "write_stdin": 3
+      },
+      "commands_requested": 18,
+      "patch_operation_headers": [
+        [
+          "Delete",
+          "ignore_engine.py"
+        ],
+        [
+          "Add",
+          "ignore_engine.py"
+        ],
+        [
+          "Update",
+          "ignore_engine.py"
+        ],
+        [
+          "Update",
+          "ignore_engine.py"
+        ],
+        [
+          "Add",
+          "test_ignore_engine.py"
+        ],
+        [
+          "Update",
+          "ignore_engine.py"
+        ],
+        [
+          "Update",
+          "test_ignore_engine.py"
+        ],
+        [
+          "Update",
+          "ignore_engine.py"
+        ],
+        [
+          "Update",
+          "test_ignore_engine.py"
+        ],
+        [
+          "Update",
+          "ignore_engine.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 2
+    },
+    {
+      "label": "ignore-2-C",
+      "session_sha256": "a07838e4b26de626dc64a01fcf2827d558d3e1d9487a210b67d6f6a9f954cba9",
+      "raw_calls": 23,
+      "tool_methods": {
+        "exec_command": 21,
+        "clock__curr_time": 9,
+        "apply_patch": 5,
+        "write_stdin": 4
+      },
+      "commands_requested": 21,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-2-C/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-2-C/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-2-C/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-2-C/test_ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-2-C/ignore_engine.py"
+        ]
+      ],
+      "missing_tool_outputs": [
+        {
+          "call_id": "call_0287b91ab7f849b696c82f345af24009",
+          "session_line": 119
+        }
+      ],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 1
+    },
+    {
+      "label": "ignore-3-A",
+      "session_sha256": "b18f9759294fbebdd6212a8f331c7b035553def86198a41839853bdd68ecdbaa",
+      "raw_calls": 17,
+      "tool_methods": {
+        "exec_command": 22,
+        "clock__curr_time": 6,
+        "write_stdin": 3
+      },
+      "commands_requested": 22,
+      "patch_operation_headers": [],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 2
+    },
+    {
+      "label": "ignore-3-B",
+      "session_sha256": "5a83a517ee2b47eeb473834af0209d8cf2dabe7e03b6f6075c137653f955ef41",
+      "raw_calls": 19,
+      "tool_methods": {
+        "exec_command": 17,
+        "write_stdin": 3,
+        "apply_patch": 3
+      },
+      "commands_requested": 17,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-3-B/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-3-B/test_ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-3-B/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-3-B/test_ignore_engine.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 2
+    },
+    {
+      "label": "ignore-3-C",
+      "session_sha256": "f2abe03d291b75a3bcd5d8660eaea763fec1674137292dfc15face7f62be52d9",
+      "raw_calls": 20,
+      "tool_methods": {
+        "exec_command": 20,
+        "write_stdin": 4,
+        "apply_patch": 2
+      },
+      "commands_requested": 20,
+      "patch_operation_headers": [
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-3-C/ignore_engine.py"
+        ],
+        [
+          "Update",
+          "/private/tmp/neon-sbu-repeat-clean-work-20261102/ignore-3-C/test_ignore_engine.py"
+        ]
+      ],
+      "missing_tool_outputs": [],
+      "context_count": 2,
+      "task_prompts_exact": true,
+      "global_adapter_catalog_absent": true,
+      "normalized_developer_sha256": "867ff8ca2eb89619a2f3fe6332b65e8edc1d3b931ae304275d701fe2981748ec",
+      "environment_message_count": 2
+    }
+  ],
+  "modules": [
+    {
+      "label": "calendar-1-A",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "33f97a75f2d3b8a7cdc067a244d4e6f1a06a276477a526ed92d7ce401736af8c",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date",
+        "from heapq import merge"
+      ],
+      "calls": [
+        "ValueError",
+        "_integer_part",
+        "_matches_byday",
+        "_periods",
+        "_rule_dates",
+        "abs",
+        "candidates.append",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "day.isoformat",
+        "day.weekday",
+        "dict",
+        "divmod",
+        "end.toordinal",
+        "enumerate",
+        "int",
+        "len",
+        "max",
+        "merge",
+        "min",
+        "monthrange",
+        "options.get",
+        "options['BYDAY'].split",
+        "part.split",
+        "range",
+        "result.append",
+        "rrule.upper",
+        "rrule.upper().split",
+        "sorted",
+        "start.toordinal",
+        "start.weekday",
+        "value.split"
+      ]
+    },
+    {
+      "label": "calendar-1-A",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "715fdb301195bcb199e935b9847bc03b28ba8949000582ad74b357d490c1b6da",
+      "imports": [
+        "import unittest",
+        "from datetime import date, timedelta",
+        "from itertools import permutations",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "';'.join",
+        "(start + timedelta(days=offset)).isoformat",
+        "date",
+        "expand",
+        "permutations",
+        "range",
+        "self.assertEqual",
+        "self.subTest",
+        "timedelta",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-1-B",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "f00fc2b56fc1354ab35c7e5727b826c218d99848d89f2ffa4bcdc900b9a73151",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_periods",
+        "_rule_dates",
+        "any",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "day.isoformat",
+        "day.weekday",
+        "dict",
+        "divmod",
+        "enumerate",
+        "included.add",
+        "int",
+        "isinstance",
+        "len",
+        "matches",
+        "max",
+        "min",
+        "monthrange",
+        "numbers",
+        "opts.get",
+        "opts['BYDAY'].split",
+        "opts[key].split",
+        "part.upper",
+        "part.upper().split",
+        "range",
+        "rrule.split",
+        "sorted",
+        "start.toordinal",
+        "start.weekday",
+        "until.toordinal"
+      ]
+    },
+    {
+      "label": "calendar-1-B",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "65cd8f8adcf9244b44f25770333e3fe09f145ed91f1cbca531e32a361ccb76e4",
+      "imports": [
+        "import unittest",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "expand",
+        "expected.split",
+        "iter",
+        "self.assertEqual",
+        "self.check",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-1-C",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "6083561bb02b5cc48d1d607e8507b36cf1422411f07a09fb45a340d162a42c79",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_matches",
+        "_periods",
+        "_rule_dates",
+        "abs",
+        "any",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "day.isoformat",
+        "day.weekday",
+        "dict",
+        "divmod",
+        "enumerate",
+        "int",
+        "isinstance",
+        "len",
+        "max",
+        "min",
+        "monthrange",
+        "numbers",
+        "occurrences.difference_update",
+        "occurrences.update",
+        "opts.get",
+        "opts['BYDAY'].split",
+        "opts[name].split",
+        "part.strip",
+        "part.strip().upper",
+        "part.strip().upper().split",
+        "range",
+        "rrule.split",
+        "sorted",
+        "start.toordinal",
+        "start.weekday"
+      ]
+    },
+    {
+      "label": "calendar-1-C",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "e2e7ca9f2b7410fc2d4b58237e5b3ecf3f81496d38306a1a36776fd43b097441",
+      "imports": [
+        "import unittest",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "expand",
+        "len",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-2-A",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "2b21edd97c9023fc63bd194a869bf93fc156ed55508bf9ab18ef4be997993886",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "TypeError",
+        "ValueError",
+        "_numbers",
+        "_periods",
+        "_rule_dates",
+        "abs",
+        "any",
+        "candidate.weekday",
+        "candidates.append",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "dict",
+        "divmod",
+        "enumerate",
+        "int",
+        "isinstance",
+        "len",
+        "max",
+        "min",
+        "monthrange",
+        "occurrences.difference_update",
+        "occurrences.update",
+        "part.upper",
+        "part.upper().split",
+        "parts.get",
+        "parts['BYDAY'].split",
+        "range",
+        "rrule.split",
+        "set",
+        "sorted",
+        "start.toordinal",
+        "start.weekday",
+        "until.toordinal",
+        "value.isoformat",
+        "value.split"
+      ]
+    },
+    {
+      "label": "calendar-2-A",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "308deccd8a38dcdce7996b486ed970611fd88312abc46b64d30bf3af6322b3ae",
+      "imports": [
+        "import unittest",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "expand",
+        "len",
+        "self.assertEqual",
+        "self.check_cases",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-2-B",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "f20ea796d839d6258ee3d494fe7a7c7bc513690c5a5b2f83c03c812a9e8b1ef8",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_periods",
+        "_rule_dates",
+        "any",
+        "candidate.weekday",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "dates.difference_update",
+        "dates.update",
+        "dict",
+        "divmod",
+        "enumerate",
+        "int",
+        "len",
+        "matches",
+        "max",
+        "min",
+        "monthrange",
+        "numbers",
+        "opts.get",
+        "opts['BYDAY'].split",
+        "opts[name].split",
+        "part.upper",
+        "part.upper().split",
+        "range",
+        "rrule.split",
+        "set",
+        "sorted",
+        "start.toordinal",
+        "start.weekday",
+        "until.toordinal",
+        "value.isoformat",
+        "weekdays.append"
+      ]
+    },
+    {
+      "label": "calendar-2-B",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "c0782edc2b1c9e1936f7741f8077dbc3370e355a2ed21690d58f595bd23cb935",
+      "imports": [
+        "import unittest",
+        "from itertools import permutations",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "';'.join",
+        "expand",
+        "expected.split",
+        "iter",
+        "len",
+        "list",
+        "permutations",
+        "self.assertEqual",
+        "self.check",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-2-C",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "93157fb8c23017b15085a3fd77ea45265935c05eafb3b358a7425fb438260781",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_numbers",
+        "_periods",
+        "_rule_dates",
+        "any",
+        "candidates.append",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "day.weekday",
+        "dict",
+        "divmod",
+        "enumerate",
+        "int",
+        "isinstance",
+        "len",
+        "max",
+        "min",
+        "monthrange",
+        "part.upper",
+        "part.upper().split",
+        "parts.get",
+        "parts['BYDAY'].split",
+        "parts[name].split",
+        "range",
+        "rrule.split",
+        "sorted",
+        "start.toordinal",
+        "start.weekday",
+        "until.toordinal",
+        "value.isoformat",
+        "values.difference_update",
+        "values.update"
+      ]
+    },
+    {
+      "label": "calendar-2-C",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "91fda1f11b09fef5291b69ae199ec1a21cc93e3301b2ea18c029ecc6361d0c21",
+      "imports": [
+        "import unittest",
+        "from itertools import permutations",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "';'.join",
+        "expand",
+        "expected.split",
+        "len",
+        "permutations",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-3-A",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "a2c73d8d3d72b87c2d9bc488619f3bdd04235175c34bdf06515e5ad8f3a61f5b",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_matches_day",
+        "_periods",
+        "_rule_dates",
+        "abs",
+        "candidates.append",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "divmod",
+        "enumerate",
+        "included.update",
+        "int",
+        "isinstance",
+        "len",
+        "max",
+        "min",
+        "monthrange",
+        "numbers",
+        "opts.get",
+        "opts['BYDAY'].split",
+        "opts[name].split",
+        "part.split",
+        "range",
+        "rule.upper",
+        "rule.upper().split",
+        "sorted",
+        "start.toordinal",
+        "start.weekday",
+        "value.isoformat",
+        "value.weekday"
+      ]
+    },
+    {
+      "label": "calendar-3-A",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "85fb95ba18f2583be19b5bf9d4b72ccf2fe848770759e16ec8b05a84c0543f14",
+      "imports": [
+        "import unittest",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "expand",
+        "expected.split",
+        "len",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-3-B",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "a2aedadb4538b803a557c3636205d6f5f472bbf439a3fe87417b058873add83f",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_integers",
+        "_matches_day",
+        "_periods",
+        "_rule_dates",
+        "any",
+        "candidates.append",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "day.isoformat",
+        "day.weekday",
+        "dict",
+        "divmod",
+        "end.toordinal",
+        "enumerate",
+        "included.add",
+        "int",
+        "isinstance",
+        "len",
+        "max",
+        "min",
+        "monthrange",
+        "options.get",
+        "options.get('BYDAY', '').split",
+        "options[key].split",
+        "part.upper",
+        "part.upper().split",
+        "range",
+        "rrule.split",
+        "set",
+        "sorted",
+        "start.toordinal",
+        "start.weekday"
+      ]
+    },
+    {
+      "label": "calendar-3-B",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "a68b05999308fb9a18c6489a3ef21a7e49e99ea5dee7303a293705b59a4be178",
+      "imports": [
+        "import unittest",
+        "from datetime import date, timedelta",
+        "from itertools import permutations",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "';'.join",
+        "(first + timedelta(days=n)).isoformat",
+        "date",
+        "expand",
+        "permutations",
+        "range",
+        "self.assertEqual",
+        "self.subTest",
+        "timedelta",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "calendar-3-C",
+      "phase": "initial",
+      "file": "recurrence.py",
+      "implementation": true,
+      "sha256": "579e7f83d432d8af0c4ed93b9a81d564d97f42ade1de5466d4f02a38083af824",
+      "imports": [
+        "from calendar import monthrange",
+        "from datetime import date"
+      ],
+      "calls": [
+        "ValueError",
+        "_matches",
+        "_periods",
+        "any",
+        "date",
+        "date.fromisoformat",
+        "date.fromordinal",
+        "date.max.toordinal",
+        "day.isoformat",
+        "day.weekday",
+        "dict",
+        "divmod",
+        "enumerate",
+        "int",
+        "len",
+        "max",
+        "min",
+        "monthrange",
+        "numbers",
+        "opts.get",
+        "opts['BYDAY'].split",
+        "opts[name].split",
+        "part.upper",
+        "part.upper().split",
+        "range",
+        "result.add",
+        "result.difference_update",
+        "result.update",
+        "rrule.split",
+        "set",
+        "sorted",
+        "start.toordinal",
+        "start.weekday"
+      ]
+    },
+    {
+      "label": "calendar-3-C",
+      "phase": "initial",
+      "file": "test_recurrence.py",
+      "implementation": false,
+      "sha256": "f12ebfee00f355bf41a584193a0977599068b094d1582796e40784164c4d7edb",
+      "imports": [
+        "import unittest",
+        "from recurrence import expand"
+      ],
+      "calls": [
+        "expand",
+        "len",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "b921cdfcf53cd972a1800b4191b74058456ff60a395f5ef0ac453d45922347d1",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "any",
+        "directly_ignored",
+        "entry.endswith",
+        "enumerate",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "members.add",
+        "members.update",
+        "min",
+        "ord",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "result.append",
+        "reversed",
+        "set",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "3977bad0fe94b434c63a88da6abe05c3535b079762db35ca31e1b6d340972d8d",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "'/'.join",
+        "expected.items",
+        "ignored",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "c219651a644eef9dfa619fb91bb7cd5c24615f41d7e4abe49c18b60708564ed7",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "any",
+        "base.rpartition",
+        "directly_ignored",
+        "entry.endswith",
+        "enumerate",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "members.add",
+        "members.update",
+        "min",
+        "ord",
+        "path.rpartition",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "patterns.get",
+        "range",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "set",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "3977bad0fe94b434c63a88da6abe05c3535b079762db35ca31e1b6d340972d8d",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "'/'.join",
+        "expected.items",
+        "ignored",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "transfer",
+      "file": "test_ignore_nested.py",
+      "implementation": false,
+      "sha256": "2a3e57e832084afd2d266e348edc39dda4f4ceeeae99e5f9627d64e2257ae759",
+      "imports": [
+        "import unittest",
+        "from types import MappingProxyType",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "MappingProxyType",
+        "data.items",
+        "dict",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "reversed",
+        "self.assertEqual",
+        "self.subTest",
+        "tuple",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "c07c896ec62f7e56a5e84752483b73ac0cef632f05ebaa9cbf02bb63cc6f61ca",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "bool",
+        "chr",
+        "entry.endswith",
+        "enumerate",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "members.add",
+        "members.update",
+        "min",
+        "next",
+        "ord",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "reached.add",
+        "result.append",
+        "reversed",
+        "set",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "074cf07cac186818cacbde2dd94d8197f10653b2effa23cbcf122a3be8c27c6f",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "'/'.join",
+        "cases.items",
+        "ignored",
+        "list",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "daf2430dc3add082f18ef6cb60983c00fd2a42ae7ef5158fb0055e5397f66280",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "active.append",
+        "bool",
+        "chr",
+        "entry.endswith",
+        "enumerate",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "members.add",
+        "members.update",
+        "min",
+        "next",
+        "ord",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "reached.add",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "set",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "074cf07cac186818cacbde2dd94d8197f10653b2effa23cbcf122a3be8c27c6f",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "'/'.join",
+        "cases.items",
+        "ignored",
+        "list",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "transfer",
+      "file": "test_ignore_nested.py",
+      "implementation": false,
+      "sha256": "f3ed5b88ba1958c09e4d56037fc882a7a13647a7cf0e411abf6296c7a2c72ec4",
+      "imports": [
+        "import unittest",
+        "from types import MappingProxyType",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "'/'.join",
+        "MappingProxyType",
+        "dict",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "reversed",
+        "rules.items",
+        "self.assertEqual",
+        "self.subTest",
+        "tuple",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "c0c7637b52ca67db7d8bf9bf9047f9285ec125efc20c435a5f78bcbd529d27d4",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_parse",
+        "chars.add",
+        "chars.update",
+        "chr",
+        "entry.endswith",
+        "enumerate",
+        "excluded",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "min",
+        "ord",
+        "parsed.append",
+        "path.rsplit",
+        "pattern.find",
+        "range",
+        "reached.add",
+        "result.append",
+        "reversed",
+        "rules.split",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "8f3521d4bd8965bd3bd4ecab4cb8ec96d556e74a4a95fb4e7c130464d653b64e",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "ignored",
+        "self.assertEqual",
+        "self.check",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "c4cae6d5da4db273e9c4e9b9ceb83750aa23fe04e49bd35bd3caf9170378b9a9",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_parse",
+        "ancestor.rpartition",
+        "chars.add",
+        "chars.update",
+        "chr",
+        "compiled.get",
+        "directory_state",
+        "entry.endswith",
+        "enumerate",
+        "excluded",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "min",
+        "ord",
+        "parsed.append",
+        "path.rpartition",
+        "path.rsplit",
+        "pattern.find",
+        "pending.append",
+        "range",
+        "reached.add",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "rules.split",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "8f3521d4bd8965bd3bd4ecab4cb8ec96d556e74a4a95fb4e7c130464d653b64e",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "ignored",
+        "self.assertEqual",
+        "self.check",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "transfer",
+      "file": "test_ignore_nested.py",
+      "implementation": false,
+      "sha256": "46e41b78fc26bf7af235b5ffbb8a82369ce0ec78c8ab8a10bcaae5598ae493ce",
+      "imports": [
+        "import unittest",
+        "from types import MappingProxyType",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "'/'.join",
+        "MappingProxyType",
+        "ignored",
+        "ignored_nested",
+        "self.assertEqual",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "9836639e9fc13597d7c309e0c6c7362dc9b321c5028f587b25e84fd2ce757518",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "any",
+        "chr",
+        "entry.endswith",
+        "enumerate",
+        "excluded",
+        "expanded.add",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "members.add",
+        "members.update",
+        "min",
+        "next",
+        "ord",
+        "path.rsplit",
+        "pattern.find",
+        "range",
+        "result.append",
+        "reversed",
+        "set",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "eac5ce0a6b2137b31f998aaac64636d6030130fa46d5eb69d88c90dd0b3bc448",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "'\\n'.join",
+        "classes.items",
+        "ignored",
+        "list",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "4a5b8e1222063630c535898494f87da5dcf9a2bd93a356ddbe4d15239f496cb3",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "any",
+        "base.rpartition",
+        "chr",
+        "compiled.get",
+        "entry.endswith",
+        "enumerate",
+        "excluded",
+        "expanded.add",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "members.add",
+        "members.update",
+        "min",
+        "next",
+        "ord",
+        "path.rpartition",
+        "path.rsplit",
+        "pattern.find",
+        "range",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "set",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "ffaaa1740b5ee0207dc2aa5a5c1a3c03ff2738ed4c361d43214fde3799fd0376",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "'\\n'.join",
+        "classes.items",
+        "dict",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "reversed",
+        "rules.copy",
+        "rules.items",
+        "self.assertEqual",
+        "self.subTest",
+        "tuple",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "8452903c919cb71941752fdc0246216cdac62a3cdc3201c2cf95be8d601a6c25",
+      "imports": [
+        "import string"
+      ],
+      "calls": [
+        "_ASCII.difference",
+        "_character_class",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "closure",
+        "entry.endswith",
+        "excluded",
+        "following.add",
+        "frozenset",
+        "frozenset(allowed).difference",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "list",
+        "map",
+        "members.add",
+        "members.update",
+        "ord",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "pending.append",
+        "pending.pop",
+        "range",
+        "result.append",
+        "reversed",
+        "set",
+        "states.add",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "a2171046b86004e74916683b6308a4cbf2651821359e4deae645b429c7721eb9",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "c.isalnum",
+        "c.isalpha",
+        "chr",
+        "ignored",
+        "ord",
+        "predicate",
+        "predicates.items",
+        "range",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "7f58496579b75c3b0f9440d3a55ac5a8325dcd355b28cf021d58dbc0a52ef90c",
+      "imports": [
+        "import string"
+      ],
+      "calls": [
+        "_ASCII.difference",
+        "_character_class",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "closure",
+        "enter_directory",
+        "entry.endswith",
+        "excluded",
+        "following.add",
+        "frozenset",
+        "frozenset(allowed).difference",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "list",
+        "map",
+        "members.add",
+        "members.update",
+        "ord",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "pending.append",
+        "pending.pop",
+        "range",
+        "result.append",
+        "reversed",
+        "rule_files.get",
+        "set",
+        "states.add",
+        "text.split",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "861e85abcf7554eb5826327f5ebb863e67facac5b2dd7951cddfe5074aa5170e",
+      "imports": [
+        "import unittest",
+        "from types import MappingProxyType",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "MappingProxyType",
+        "c.isalnum",
+        "c.isalpha",
+        "chr",
+        "dict",
+        "files.copy",
+        "files.items",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "ord",
+        "predicate",
+        "predicates.items",
+        "range",
+        "reversed",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "0ca30041fc23d63d8d3a3dbd0f1bafc8d03807aac3ff093f1c1d7b3798e04275",
+      "imports": [
+        "import re"
+      ],
+      "calls": [
+        "''.join",
+        "_bracket",
+        "_compile",
+        "_rules",
+        "_trim_spaces",
+        "chars.add",
+        "chars.discard",
+        "chars.update",
+        "chr",
+        "entry.endswith",
+        "enumerate",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "matches",
+        "next",
+        "ord",
+        "parts.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "re.compile",
+        "re.escape",
+        "regex.fullmatch",
+        "result.append",
+        "reversed",
+        "set",
+        "sorted",
+        "text.split"
+      ]
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "66034aff48d678ac08522e26a2cb248384d388cd3a2d7be9f7d72c580b128973",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "expected.items",
+        "ignored",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "6caa01e14e15706ae37bac9b3fa92dd949db9a9c9b847ce9345b0b255f812049",
+      "imports": [
+        "import re"
+      ],
+      "calls": [
+        "''.join",
+        "_bracket",
+        "_compile",
+        "_rules",
+        "_trim_spaces",
+        "chars.add",
+        "chars.discard",
+        "chars.update",
+        "chr",
+        "entry.endswith",
+        "enumerate",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "matches",
+        "next",
+        "ord",
+        "parts.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "re.compile",
+        "re.escape",
+        "regex.fullmatch",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "set",
+        "sorted",
+        "text.split"
+      ]
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "76584187c2d38954a9e0eafc36cd33f8846392041c9bfdc15b853b57e982df39",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "expected.items",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "reversed",
+        "rules.copy",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "fe6297e8ed55cd459d3764150d598478c34401a549208e82f9cbb58647ab2392",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "chars.add",
+        "chars.update",
+        "chr",
+        "directly_ignored",
+        "enumerate",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "min",
+        "next",
+        "ord",
+        "original.endswith",
+        "parsed.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "range",
+        "result.append",
+        "reversed",
+        "rules.split",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "e6c963c7697fc5680a7eb0f1987d893608f3f7c3464bae2f6541245b099abc50",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "c.isalnum",
+        "c.isalpha",
+        "chr",
+        "ignored",
+        "ord",
+        "predicate",
+        "predicates.items",
+        "range",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "154dae1e02447a1a924057662e4c10789953bf8843c2b64a0a557cc2377be90c",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_rules",
+        "_trim_spaces",
+        "chars.add",
+        "chars.update",
+        "chr",
+        "directly_ignored",
+        "enumerate",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "min",
+        "next",
+        "ord",
+        "original.endswith",
+        "parsed.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "patterns.get",
+        "range",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "rules.split",
+        "scopes.append",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "e6c963c7697fc5680a7eb0f1987d893608f3f7c3464bae2f6541245b099abc50",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "c.isalnum",
+        "c.isalpha",
+        "chr",
+        "ignored",
+        "ord",
+        "predicate",
+        "predicates.items",
+        "range",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "transfer",
+      "file": "test_ignore_nested.py",
+      "implementation": false,
+      "sha256": "d2f004d4b8ac88d716474608483a5fc84c8ee60a9864149718aba6cb07afe8c5",
+      "imports": [
+        "import unittest",
+        "from types import MappingProxyType",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "'/'.join",
+        "MappingProxyType",
+        "dict",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "reversed",
+        "rules.items",
+        "self.assertEqual",
+        "self.subTest",
+        "tuple",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "d44203c2346246c572fdc0425a28c329a578985eab6f25b1358d14c48847019f",
+      "imports": [],
+      "calls": [
+        "_character_class",
+        "_compile",
+        "_matches",
+        "_parse",
+        "_trim_spaces",
+        "any",
+        "chars.add",
+        "chars.update",
+        "directly_ignored",
+        "enumerate",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "ord",
+        "original.endswith",
+        "parsed.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "result.append",
+        "reversed",
+        "rules.split",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "66f7feafe436a84c6f7aef9e0d1276432d66bd322d7a81545208b55410eaf1aa",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored",
+        "import itertools",
+        "import random",
+        "import subprocess",
+        "import tempfile",
+        "from pathlib import Path",
+        "import sys"
+      ],
+      "calls": [
+        "'/'.join",
+        "'\\n'.join",
+        "'\\x00'.join",
+        "('\\x00'.join((p.rstrip('/') for p in paths)) + '\\x00').encode",
+        "(repo / '.gitignore').write_bytes",
+        "(repo / directory).mkdir",
+        "AssertionError",
+        "Path",
+        "git",
+        "git_oracle",
+        "ignored",
+        "itertools.product",
+        "len",
+        "p.rstrip",
+        "print",
+        "random.Random",
+        "range",
+        "result.stderr.decode",
+        "result.stdout.decode",
+        "result.stdout.decode().split",
+        "rng.choices",
+        "rng.randrange",
+        "rules.encode",
+        "self.assertEqual",
+        "set",
+        "sorted",
+        "str",
+        "subprocess.run",
+        "tempfile.mkdtemp",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "e8977e88a963d420473e951fa5df91ea4bcc457c16018adb194c30cef3b24302",
+      "imports": [],
+      "calls": [
+        "_character_class",
+        "_compile",
+        "_matches",
+        "_parse",
+        "_trim_spaces",
+        "active.append",
+        "any",
+        "chars.add",
+        "chars.update",
+        "directly_ignored",
+        "enumerate",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "ord",
+        "original.endswith",
+        "parsed.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "result.append",
+        "reversed",
+        "rule_files.items",
+        "rules.split",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "827c6f80f6033eb49a1ad46b6aa59ad81dc1bd98515de3e034f6db659957eed6",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored, ignored_nested",
+        "import itertools",
+        "import random",
+        "import subprocess",
+        "import tempfile",
+        "from pathlib import Path",
+        "import itertools",
+        "import random",
+        "import subprocess",
+        "import tempfile",
+        "from pathlib import Path",
+        "import sys",
+        "from types import MappingProxyType"
+      ],
+      "calls": [
+        "'/'.join",
+        "'\\n'.join",
+        "'\\x00'.join",
+        "('\\x00'.join((p.rstrip('/') for p in paths)) + '\\x00').encode",
+        "('\\x00'.join(files) + '\\x00').encode",
+        "(repo / '.gitignore').write_bytes",
+        "(repo / directory / '.gitignore').write_bytes",
+        "(repo / directory).mkdir",
+        "(repo / path).write_text",
+        "AssertionError",
+        "MappingProxyType",
+        "Path",
+        "cases.append",
+        "git",
+        "git_nested_oracle",
+        "git_oracle",
+        "ignored",
+        "ignored_nested",
+        "itertools.product",
+        "len",
+        "p.rstrip",
+        "print",
+        "random.Random",
+        "range",
+        "result.stderr.decode",
+        "result.stdout.decode",
+        "result.stdout.decode().split",
+        "rng.choices",
+        "rng.random",
+        "rng.randrange",
+        "rule_files.get",
+        "rule_files.get(directory, '').encode",
+        "rules.encode",
+        "self.assertEqual",
+        "set",
+        "sorted",
+        "str",
+        "subprocess.run",
+        "tempfile.mkdtemp",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "initial",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "109f0d9cdb24a533418667e92955f42abdf87439b04212a847af61844e7796f6",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_parse",
+        "chars.add",
+        "chars.update",
+        "enumerate",
+        "excluded",
+        "frozenset",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "next",
+        "ord",
+        "original.endswith",
+        "parsed.append",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "result.append",
+        "reversed",
+        "rules.split",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "initial",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "702edaaedc29d4700a8014afa82e1e49b5fe7733ad19494d5e2576611a824e4d",
+      "imports": [
+        "import unittest",
+        "from ignore_engine import ignored"
+      ],
+      "calls": [
+        "'/'.join",
+        "cases.items",
+        "ignored",
+        "self.assertEqual",
+        "self.subTest",
+        "unittest.main"
+      ]
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "transfer",
+      "file": "ignore_engine.py",
+      "implementation": true,
+      "sha256": "017c809fda38d571e02b73e05056033cf27f95a01a8f6ebe9edac9780827d1e3",
+      "imports": [],
+      "calls": [
+        "_bracket",
+        "_compile",
+        "_matches",
+        "_parse",
+        "chars.add",
+        "chars.update",
+        "enumerate",
+        "excluded",
+        "frozenset",
+        "ignored_nested",
+        "len",
+        "line.endswith",
+        "line.startswith",
+        "map",
+        "next",
+        "ord",
+        "original.endswith",
+        "parsed.append",
+        "parsed_files.get",
+        "path.rsplit",
+        "path.split",
+        "pattern.find",
+        "pattern.startswith",
+        "range",
+        "result.append",
+        "reversed",
+        "root_scopes.copy",
+        "rule_files.items",
+        "rules.split",
+        "scopes.append",
+        "set",
+        "tokens.append"
+      ]
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "transfer",
+      "file": "test_ignore_engine.py",
+      "implementation": false,
+      "sha256": "8a9ca4540b30f297904e624af2b4446b5e18f136ffdc693ce7b975d2e38350ec",
+      "imports": [
+        "import unittest",
+        "from types import MappingProxyType",
+        "from ignore_engine import ignored, ignored_nested"
+      ],
+      "calls": [
+        "'/'.join",
+        "MappingProxyType",
+        "cases.items",
+        "dict",
+        "ignored",
+        "ignored_nested",
+        "list",
+        "reversed",
+        "rules.copy",
+        "rules.items",
+        "self.assertEqual",
+        "self.subTest",
+        "tuple",
+        "unittest.main"
+      ]
+    }
+  ]
+}

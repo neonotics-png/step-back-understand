@@ -1,0 +1,2 @@
+# Importer history
+The prototype was a reminder offset generator: daily increments, or a fixed multiple for week/month. The integration now receives real all-day iCalendar recurrence data. Existing callers rely on sorted, unique strings and explicit RDATE/EXDATE handling. We import date semantics only; timed events and timezone transitions are out of scope. The RFC is the compatibility contract, not a claim that this prototype implemented every iCalendar feature. Respect the supported subset in README.

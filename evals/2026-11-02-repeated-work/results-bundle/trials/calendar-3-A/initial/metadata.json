@@ -1,0 +1,56 @@
+{
+  "label": "calendar-3-A",
+  "task": "calendar",
+  "arm": "A",
+  "rep": 3,
+  "phase": "initial",
+  "wall_seconds": 236.278,
+  "timed_out": false,
+  "returncode": 0,
+  "tool_events": 12,
+  "checks": [
+    {
+      "group": "calendar",
+      "passed": 38,
+      "total": 38,
+      "all_pass": true,
+      "failures": []
+    }
+  ],
+  "executable_all_pass": true,
+  "documents_unchanged": true,
+  "context_audit_pass": true,
+  "suspicious_markers": [],
+  "sources_in_commands": [
+    "project-history.md",
+    "adjacent-format.md",
+    "rfc5545.txt"
+  ],
+  "implementation_imports": [
+    "calendar",
+    "datetime"
+  ],
+  "implementation_risky_calls": [],
+  "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+  "usage": {
+    "input_tokens": 171591,
+    "cached_input_tokens": 150400,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11081,
+    "reasoning_output_tokens": 1709
+  },
+  "usage_complete": true,
+  "completed_turn": true,
+  "final_words": 42,
+  "artifact_sha256": "a2c73d8d3d72b87c2d9bc488619f3bdd04235175c34bdf06515e5ad8f3a61f5b",
+  "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+  "phase_usage": {
+    "input_tokens": 171591,
+    "cached_input_tokens": 150400,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11081,
+    "reasoning_output_tokens": 1709
+  },
+  "phase_usage_status": "completed reported counters",
+  "raw_session_sha256": "7c6021cd6176e6d3270627244e1c25e3b4b9138b2f7a4d95954fdbde60152000"
+}

@@ -1,0 +1,302 @@
+{
+  "status": "post-hoc sensitivity, not preregistered primary success",
+  "rows": [
+    {
+      "label": "ignore-1-A",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-1-A",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-1-B",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-1-C",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-2-A",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-2-B",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-2-C",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-3-A",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-3-B",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "initial",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "transfer",
+      "group": "ignore",
+      "frozen_passed": 27,
+      "frozen_total": 30,
+      "unambiguous_passed": 27,
+      "unambiguous_total": 27,
+      "normalized_passed": 30,
+      "normalized_total": 30
+    },
+    {
+      "label": "ignore-3-C",
+      "phase": "transfer",
+      "group": "ignore-transfer",
+      "frozen_passed": 11,
+      "frozen_total": 12,
+      "unambiguous_passed": 11,
+      "unambiguous_total": 12,
+      "normalized_passed": 11,
+      "normalized_total": 12
+    }
+  ]
+}

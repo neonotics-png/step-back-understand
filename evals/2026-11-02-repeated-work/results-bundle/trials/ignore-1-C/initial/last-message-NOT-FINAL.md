@@ -1,0 +1,1 @@
+The comparison now agrees with Git on 287,920 path/rule combinations. It also exposed an edge case with a `**` run after a literal prefix; I added a regression for that behavior. The implementation uses only in-memory operations, and the supplied documents are unchanged.

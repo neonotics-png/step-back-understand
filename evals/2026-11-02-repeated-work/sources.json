@@ -1,0 +1,26 @@
+[
+  {
+    "path": "fixtures/ignore/docs/gitignore.adoc",
+    "url": "https://raw.githubusercontent.com/git/git/v2.49.0/Documentation/gitignore.adoc",
+    "bytes": 8918,
+    "sha256": "55e921fbc99d55d757739df4f0e143a00dcc93ea92c57ab27eeb1075f3c89577"
+  },
+  {
+    "path": "fixtures/ignore/docs/wildmatch.c",
+    "url": "https://raw.githubusercontent.com/git/git/v2.49.0/wildmatch.c",
+    "bytes": 8237,
+    "sha256": "059af01375bfce4e46366af58d5cf2bdfd0cf7528b72fd18e8c92ed02d79916f"
+  },
+  {
+    "path": "fixtures/ignore/docs/COPYING",
+    "url": "https://raw.githubusercontent.com/git/git/v2.49.0/COPYING",
+    "bytes": 18765,
+    "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"
+  },
+  {
+    "path": "fixtures/calendar/docs/rfc5545.txt",
+    "url": "https://www.rfc-editor.org/rfc/rfc5545.txt",
+    "bytes": 345537,
+    "sha256": "c256f809479d98aa23d71bbd1658b3800ea9f13f41ca56e59c8d2de1b31cbfcb"
+  }
+]

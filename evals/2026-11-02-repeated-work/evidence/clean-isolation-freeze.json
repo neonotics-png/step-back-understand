@@ -1,0 +1,17 @@
+{
+  "base_freeze_sha256": "c64aadfa0746d0451cc10598ce1b49d365d15fe4a90f85c6796ccec7d1dd3d31",
+  "runner_sha256": "ba65c5606609d45071d4df03d8e9fbf92c20047bca5e1e40e2c60724ebfc06b3",
+  "skills_override_sha256": "7fbeaf5e3988fc55148f92763cf256fb72dffc3642ad8b7319040311b5fe39cd",
+  "changes": [
+    "fresh work/output namespaces",
+    "dedicated Codex home",
+    "disable 142 independently discovered skills per process",
+    "post-run prompt-envelope and outside-guidance audit stops scheduling"
+  ],
+  "task_skill_checks_schedule_budgets_unchanged": true,
+  "excluded_attempts": [
+    "original runs: global adapter instructions",
+    "isolated-home-2306 runs: auto ce-work skill"
+  ],
+  "preflight": "prompt-context-audit.json plus actual add.py repair with independent 3+4 and -2+7 assertions; smoke exit 0"
+}

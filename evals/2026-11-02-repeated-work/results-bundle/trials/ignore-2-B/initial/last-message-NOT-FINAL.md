@@ -1,0 +1,1 @@
+The implementation matches Git across 841 rule sets and 155 paths, including negation and implicit parents. I’m adding regression tests and checking ASCII classes, escaping, and whitespace edge cases.

@@ -1,0 +1,1619 @@
+{
+  "ignore": [
+    {
+      "name": "basenames",
+      "args": [
+        [
+          "a.log",
+          "a.txt",
+          "sub/a.log",
+          "deep/x/a.log",
+          "dir.log/",
+          "dir.log/file"
+        ],
+        "*.log\n"
+      ],
+      "expected": [
+        "a.log",
+        "sub/a.log",
+        "deep/x/a.log",
+        "dir.log/",
+        "dir.log/file"
+      ]
+    },
+    {
+      "name": "root-anchor",
+      "args": [
+        [
+          "build/",
+          "build/a",
+          "sub/build/",
+          "sub/build/a",
+          "buildx/a"
+        ],
+        "/build\n"
+      ],
+      "expected": [
+        "build/",
+        "build/a"
+      ]
+    },
+    {
+      "name": "slash-relative",
+      "args": [
+        [
+          "docs/a.txt",
+          "docs/sub/a.txt",
+          "x/docs/a.txt",
+          "docs/a.md"
+        ],
+        "docs/*.txt\n"
+      ],
+      "expected": [
+        "docs/a.txt"
+      ]
+    },
+    {
+      "name": "excluded-parent",
+      "args": [
+        [
+          "build/",
+          "build/keep.txt",
+          "build/x.txt",
+          "x/build/keep.txt"
+        ],
+        "build/\n!build/keep.txt\n"
+      ],
+      "expected": [
+        "build/",
+        "build/keep.txt",
+        "build/x.txt",
+        "x/build/keep.txt"
+      ]
+    },
+    {
+      "name": "reopen-parent",
+      "args": [
+        [
+          "build/",
+          "build/keep/",
+          "build/keep/a",
+          "build/lost/a",
+          "build/lost/",
+          "build/a"
+        ],
+        "build/*\n!build/keep/\n"
+      ],
+      "expected": [
+        "build/",
+        "build/lost/a",
+        "build/lost/",
+        "build/a"
+      ]
+    },
+    {
+      "name": "directory-only",
+      "args": [
+        [
+          "cache/",
+          "cache/a",
+          "sub/cache",
+          "x/cache/",
+          "x/cache/a"
+        ],
+        "cache/\n"
+      ],
+      "expected": [
+        "cache/",
+        "cache/a",
+        "x/cache/",
+        "x/cache/a"
+      ]
+    },
+    {
+      "name": "negation-order",
+      "args": [
+        [
+          "keep.log",
+          "a.log",
+          "sub/a.log",
+          "sub/x/a.log"
+        ],
+        "*.log\n!keep.log\nkeep.log\n!sub/*.log\n"
+      ],
+      "expected": [
+        "keep.log",
+        "a.log",
+        "sub/x/a.log"
+      ]
+    },
+    {
+      "name": "literal-markers",
+      "args": [
+        [
+          "#tag",
+          "!important",
+          "ignored",
+          "sub/#tag",
+          "sub/!important"
+        ],
+        "\\#tag\n\\!important\n#ignored\n"
+      ],
+      "expected": [
+        "#tag",
+        "!important",
+        "sub/#tag",
+        "sub/!important"
+      ]
+    },
+    {
+      "name": "trailing-space",
+      "args": [
+        [
+          "plain",
+          "plain ",
+          "space",
+          "space ",
+          "x/space "
+        ],
+        "plain   \nspace\\ \n"
+      ],
+      "expected": [
+        "plain",
+        "space ",
+        "x/space "
+      ]
+    },
+    {
+      "name": "leading-space",
+      "args": [
+        [
+          "lead",
+          " lead",
+          "sub/ lead"
+        ],
+        " lead\n"
+      ],
+      "expected": [
+        " lead",
+        "sub/ lead"
+      ]
+    },
+    {
+      "name": "starstar-head",
+      "args": [
+        [
+          "temp/",
+          "temp/a",
+          "a/temp/",
+          "a/temp/x",
+          "a/b/temp",
+          "attempt"
+        ],
+        "**/temp\n"
+      ],
+      "expected": [
+        "temp/",
+        "temp/a",
+        "a/temp/",
+        "a/temp/x",
+        "a/b/temp"
+      ]
+    },
+    {
+      "name": "starstar-middle",
+      "args": [
+        [
+          "a/b",
+          "a/x/b/",
+          "a/x/y/b",
+          "x/a/b",
+          "a/x/b/c",
+          "a/bc"
+        ],
+        "a/**/b\n"
+      ],
+      "expected": [
+        "a/b",
+        "a/x/b/",
+        "a/x/y/b",
+        "a/x/b/c"
+      ]
+    },
+    {
+      "name": "starstar-tail",
+      "args": [
+        [
+          "abc/",
+          "abc/x/",
+          "abc/x/y",
+          "x/abc/y",
+          "abcd/x"
+        ],
+        "abc/**\n"
+      ],
+      "expected": [
+        "abc/",
+        "abc/x/",
+        "abc/x/y"
+      ]
+    },
+    {
+      "name": "ordinary-double",
+      "args": [
+        [
+          "abcd",
+          "abxcd",
+          "ab/x/cd",
+          "x/abYYcd",
+          "abZZcd/",
+          "abZZcd/x"
+        ],
+        "ab**cd\n"
+      ],
+      "expected": [
+        "abcd",
+        "abxcd",
+        "x/abYYcd",
+        "abZZcd/",
+        "abZZcd/x"
+      ]
+    },
+    {
+      "name": "questions",
+      "args": [
+        [
+          "file1.c",
+          "file2.h",
+          "file12.c",
+          "x/file3.h",
+          "file.c",
+          "filex.py"
+        ],
+        "file?.[ch]\n"
+      ],
+      "expected": [
+        "file1.c",
+        "file2.h",
+        "x/file3.h"
+      ]
+    },
+    {
+      "name": "negated-class",
+      "args": [
+        [
+          "a.dat",
+          "bingo.dat",
+          "d.dat",
+          "x/Z.dat",
+          "x/c.dat"
+        ],
+        "[!a-c]*.dat\n"
+      ],
+      "expected": [
+        "d.dat",
+        "x/Z.dat"
+      ]
+    },
+    {
+      "name": "posix-classes",
+      "args": [
+        [
+          "1a.txt",
+          "9Z.txt",
+          "aa.txt",
+          "11.txt",
+          "x/2B.txt",
+          "1-.txt"
+        ],
+        "[[:digit:]][[:alpha:]].txt\n"
+      ],
+      "expected": [
+        "1a.txt",
+        "9Z.txt",
+        "x/2B.txt"
+      ]
+    },
+    {
+      "name": "escaped-globs",
+      "args": [
+        [
+          "a*b",
+          "acb",
+          "q?x",
+          "qxx",
+          "sub/a*b",
+          "sub/q?x"
+        ],
+        "a\\*b\nq\\?x\n"
+      ],
+      "expected": [
+        "a*b",
+        "q?x",
+        "sub/a*b",
+        "sub/q?x"
+      ]
+    },
+    {
+      "name": "case-and-dot",
+      "args": [
+        [
+          "a.TMP",
+          "a.tmp",
+          ".env",
+          "x/.env",
+          "x/.cache/",
+          "x/.cache/a"
+        ],
+        "*.TMP\n.*\n"
+      ],
+      "expected": [
+        "a.TMP",
+        ".env",
+        "x/.env",
+        "x/.cache/",
+        "x/.cache/a"
+      ]
+    },
+    {
+      "name": "duplicates",
+      "args": [
+        [
+          "a.tmp",
+          "a.txt",
+          "a.tmp",
+          "x/b.tmp",
+          "x/b.tmp"
+        ],
+        "*.tmp\n"
+      ],
+      "expected": [
+        "a.tmp",
+        "a.tmp",
+        "x/b.tmp",
+        "x/b.tmp"
+      ]
+    },
+    {
+      "name": "directory-reinclusion",
+      "args": [
+        [
+          "a.py",
+          "a.txt",
+          "src/",
+          "src/a.py",
+          "src/a.txt",
+          "src/deep/",
+          "src/deep/a.py"
+        ],
+        "*\n!*/\n!*.py\n"
+      ],
+      "expected": [
+        "a.txt",
+        "src/a.txt"
+      ]
+    },
+    {
+      "name": "negated-descendants",
+      "args": [
+        [
+          "folder/",
+          "folder/good",
+          "folder/bad",
+          "x/folder/",
+          "x/folder/bad"
+        ],
+        "folder\n!folder/\nfolder/*\n!folder/good\n"
+      ],
+      "expected": [
+        "folder/",
+        "folder/bad"
+      ]
+    },
+    {
+      "name": "grid-00",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "a/*/z\n"
+      ],
+      "expected": [
+        "a/x/z"
+      ]
+    },
+    {
+      "name": "grid-01",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "a/**/z\n"
+      ],
+      "expected": [
+        "a/z",
+        "a/x/z",
+        "a/x/y/z"
+      ]
+    },
+    {
+      "name": "grid-02",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "**/z\n"
+      ],
+      "expected": [
+        "z",
+        "a/z",
+        "b/z",
+        "aa/z",
+        "ab/z",
+        "ad/z",
+        "a/x/z",
+        "a/x/y/z",
+        "x/a/z"
+      ]
+    },
+    {
+      "name": "grid-03",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "[a-c]?/z\n"
+      ],
+      "expected": [
+        "aa/z",
+        "ab/z",
+        "ad/z"
+      ]
+    },
+    {
+      "name": "grid-04",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "a/**\n"
+      ],
+      "expected": [
+        "a/z",
+        "a/x/z",
+        "a/x/y/z",
+        "a/b/n.log",
+        "a/x/b/n.log",
+        "a/x/b/y/n.log"
+      ]
+    },
+    {
+      "name": "grid-05",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "a?\n"
+      ],
+      "expected": [
+        "aa/z",
+        "ab/z",
+        "ad/z",
+        "a1/",
+        "aa/",
+        "a1/file"
+      ]
+    },
+    {
+      "name": "grid-06",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "*/z\n"
+      ],
+      "expected": [
+        "a/z",
+        "b/z",
+        "aa/z",
+        "ab/z",
+        "ad/z"
+      ]
+    },
+    {
+      "name": "grid-07",
+      "args": [
+        [
+          "z",
+          "a/z",
+          "b/z",
+          "aa/z",
+          "ab/z",
+          "ad/z",
+          "a/x/z",
+          "a/x/y/z",
+          "x/a/z",
+          "a/b/n.log",
+          "a/x/b/n.log",
+          "a/x/b/y/n.log",
+          "a1/",
+          "aa/",
+          "a1/file"
+        ],
+        "a/**/b/*.log\n"
+      ],
+      "expected": [
+        "a/b/n.log",
+        "a/x/b/n.log"
+      ]
+    }
+  ],
+  "ignore-transfer": [
+    {
+      "name": "nested-reinclude",
+      "args": [
+        [
+          "a.log",
+          "src/a.log",
+          "src/keep.log",
+          "src/deep/keep.log",
+          "other/keep.log"
+        ],
+        {
+          "": "*.log\n",
+          "src": "!keep.log\n"
+        },
+        []
+      ],
+      "expected": [
+        "a.log",
+        "src/a.log",
+        "other/keep.log"
+      ]
+    },
+    {
+      "name": "relative-anchor",
+      "args": [
+        [
+          "build/a",
+          "src/build/",
+          "src/build/a",
+          "src/deep/build/a",
+          "x/src/build/a"
+        ],
+        {
+          "src": "/build/\n"
+        },
+        []
+      ],
+      "expected": [
+        "src/build/",
+        "src/build/a"
+      ]
+    },
+    {
+      "name": "blocked-rules",
+      "args": [
+        [
+          "out/",
+          "out/keep.txt",
+          "out/sub/",
+          "out/sub/ok",
+          "other/ok"
+        ],
+        {
+          "": "out/\n",
+          "out": "!keep.txt\n!*/\n",
+          "out/sub": "!*\n"
+        },
+        []
+      ],
+      "expected": [
+        "out/",
+        "out/keep.txt",
+        "out/sub/",
+        "out/sub/ok"
+      ]
+    },
+    {
+      "name": "root-reopens",
+      "args": [
+        [
+          "out/a",
+          "out/sub/",
+          "out/sub/a.tmp",
+          "out/sub/keep.tmp",
+          "out/sub/b.txt"
+        ],
+        {
+          "": "out/*\n!out/sub/\n",
+          "out/sub": "*.tmp\n!keep.tmp\n"
+        },
+        []
+      ],
+      "expected": [
+        "out/a",
+        "out/sub/a.tmp"
+      ]
+    },
+    {
+      "name": "depth-precedence",
+      "args": [
+        [
+          "x.dat",
+          "a/x.dat",
+          "a/b/x.dat",
+          "a/b/ok.dat",
+          "a/c/x.dat",
+          "other/a/x.dat"
+        ],
+        {
+          "": "*.dat\n",
+          "a": "!*.dat\n",
+          "a/b": "*.dat\n!ok.dat\n"
+        },
+        []
+      ],
+      "expected": [
+        "x.dat",
+        "a/b/x.dat",
+        "other/a/x.dat"
+      ]
+    },
+    {
+      "name": "sibling-isolation",
+      "args": [
+        [
+          "left/a.tmp",
+          "right/a.tmp",
+          "left/a.log",
+          "right/a.log",
+          "else/a.tmp"
+        ],
+        {
+          "left": "*.tmp\n",
+          "right": "*.log\n"
+        },
+        []
+      ],
+      "expected": [
+        "left/a.tmp",
+        "right/a.log"
+      ]
+    },
+    {
+      "name": "own-directory",
+      "args": [
+        [
+          "foo/",
+          "foo/a",
+          "foo/sub/a"
+        ],
+        {
+          "": "foo/\n",
+          "foo": "!foo\n!*/\n"
+        },
+        []
+      ],
+      "expected": [
+        "foo/",
+        "foo/a",
+        "foo/sub/a"
+      ]
+    },
+    {
+      "name": "tracked-under-parent",
+      "args": [
+        [
+          "cache/",
+          "cache/a.txt",
+          "cache/b.txt",
+          "a.tmp",
+          "b.tmp"
+        ],
+        {
+          "": "cache/\n*.tmp\n",
+          "cache": "*.txt\n"
+        },
+        [
+          "cache/a.txt",
+          "a.tmp"
+        ]
+      ],
+      "expected": [
+        "cache/b.txt",
+        "b.tmp"
+      ]
+    },
+    {
+      "name": "nested-wildmatch",
+      "args": [
+        [
+          "src/temp/",
+          "src/temp/keep",
+          "src/x/temp/keep",
+          "temp/keep",
+          "src/x/a"
+        ],
+        {
+          "src": "**/temp/\n!**/temp/keep\n"
+        },
+        []
+      ],
+      "expected": [
+        "src/temp/",
+        "src/temp/keep",
+        "src/x/temp/keep"
+      ]
+    },
+    {
+      "name": "nested-dir-v-file",
+      "args": [
+        [
+          "src/cache/",
+          "src/cache/a",
+          "src/sub/cache",
+          "other/cache/"
+        ],
+        {
+          "src": "cache/\n"
+        },
+        []
+      ],
+      "expected": [
+        "src/cache/",
+        "src/cache/a"
+      ]
+    },
+    {
+      "name": "duplicate-tracked",
+      "args": [
+        [
+          "a.tmp",
+          "a.tmp",
+          "b.tmp",
+          "b.tmp"
+        ],
+        {
+          "": "*.tmp\n"
+        },
+        [
+          "a.tmp"
+        ]
+      ],
+      "expected": [
+        "b.tmp",
+        "b.tmp"
+      ]
+    },
+    {
+      "name": "empty-root",
+      "args": [
+        [
+          "1.log",
+          "a/1.log",
+          "a/b/1.log",
+          "a/b/x/2.log",
+          "a/b/a.log"
+        ],
+        {
+          "a/b": "[[:digit:]]*.log\n"
+        },
+        []
+      ],
+      "expected": [
+        "a/b/1.log",
+        "a/b/x/2.log"
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "name": "daily",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;COUNT=5",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-02",
+        "2024-01-03",
+        "2024-01-04",
+        "2024-01-05"
+      ]
+    },
+    {
+      "name": "daily-interval-until",
+      "args": [
+        "2024-01-01",
+        "INTERVAL=3;UNTIL=20240110;FREQ=DAILY",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-04",
+        "2024-01-07",
+        "2024-01-10"
+      ]
+    },
+    {
+      "name": "daily-filter",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;BYDAY=MO,WE;COUNT=8",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-03",
+        "2024-01-08",
+        "2024-01-10",
+        "2024-01-15",
+        "2024-01-17",
+        "2024-01-22",
+        "2024-01-24"
+      ]
+    },
+    {
+      "name": "daily-month-days",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;BYMONTHDAY=1,-1;COUNT=7",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-31",
+        "2024-02-01",
+        "2024-02-29",
+        "2024-03-01",
+        "2024-03-31",
+        "2024-04-01"
+      ]
+    },
+    {
+      "name": "weekly-default",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=2;COUNT=5",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-17",
+        "2024-01-31",
+        "2024-02-14",
+        "2024-02-28"
+      ]
+    },
+    {
+      "name": "weekly-multiple",
+      "args": [
+        "2024-01-01",
+        "FREQ=WEEKLY;BYDAY=MO,WE,FR;COUNT=8",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-03",
+        "2024-01-05",
+        "2024-01-08",
+        "2024-01-10",
+        "2024-01-12",
+        "2024-01-15",
+        "2024-01-17"
+      ]
+    },
+    {
+      "name": "weekly-MO",
+      "args": [
+        "1997-08-05",
+        "FREQ=WEEKLY;INTERVAL=2;COUNT=8;BYDAY=TU,SU;WKST=MO",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "1997-08-05",
+        "1997-08-10",
+        "1997-08-19",
+        "1997-08-24",
+        "1997-09-02",
+        "1997-09-07",
+        "1997-09-16",
+        "1997-09-21"
+      ]
+    },
+    {
+      "name": "weekly-SU",
+      "args": [
+        "1997-08-05",
+        "FREQ=WEEKLY;INTERVAL=2;COUNT=8;BYDAY=TU,SU;WKST=SU",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "1997-08-05",
+        "1997-08-17",
+        "1997-08-19",
+        "1997-08-31",
+        "1997-09-02",
+        "1997-09-14",
+        "1997-09-16",
+        "1997-09-28"
+      ]
+    },
+    {
+      "name": "month-end-skip",
+      "args": [
+        "2024-01-31",
+        "FREQ=MONTHLY;COUNT=6",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-31",
+        "2024-03-31",
+        "2024-05-31",
+        "2024-07-31",
+        "2024-08-31",
+        "2024-10-31"
+      ]
+    },
+    {
+      "name": "monthly-interval",
+      "args": [
+        "2024-01-31",
+        "FREQ=MONTHLY;INTERVAL=2;COUNT=7",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-31",
+        "2024-03-31",
+        "2024-05-31",
+        "2024-07-31",
+        "2025-01-31",
+        "2025-03-31",
+        "2025-05-31"
+      ]
+    },
+    {
+      "name": "last-day",
+      "args": [
+        "2024-01-31",
+        "FREQ=MONTHLY;BYMONTHDAY=-1;COUNT=5",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-31",
+        "2024-02-29",
+        "2024-03-31",
+        "2024-04-30",
+        "2024-05-31"
+      ]
+    },
+    {
+      "name": "both-ends",
+      "args": [
+        "2024-01-01",
+        "FREQ=MONTHLY;BYMONTHDAY=1,-1;COUNT=7",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-31",
+        "2024-02-01",
+        "2024-02-29",
+        "2024-03-01",
+        "2024-03-31",
+        "2024-04-01"
+      ]
+    },
+    {
+      "name": "last-Friday",
+      "args": [
+        "2024-01-26",
+        "FREQ=MONTHLY;BYDAY=-1FR;COUNT=6",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-26",
+        "2024-02-23",
+        "2024-03-29",
+        "2024-04-26",
+        "2024-05-31",
+        "2024-06-28"
+      ]
+    },
+    {
+      "name": "second-Tuesday",
+      "args": [
+        "2024-01-09",
+        "FREQ=MONTHLY;BYDAY=2TU;COUNT=5",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-09",
+        "2024-02-13",
+        "2024-03-12",
+        "2024-04-09",
+        "2024-05-14"
+      ]
+    },
+    {
+      "name": "ordinal-mixture",
+      "args": [
+        "2024-01-01",
+        "FREQ=MONTHLY;BYDAY=1MO,-1FR;COUNT=9",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-26",
+        "2024-02-05",
+        "2024-02-23",
+        "2024-03-04",
+        "2024-03-29",
+        "2024-04-01",
+        "2024-04-26",
+        "2024-05-06"
+      ]
+    },
+    {
+      "name": "last-business",
+      "args": [
+        "2024-01-31",
+        "FREQ=MONTHLY;BYDAY=MO,TU,WE,TH,FR;BYSETPOS=-1;COUNT=8",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-31",
+        "2024-02-29",
+        "2024-03-29",
+        "2024-04-30",
+        "2024-05-31",
+        "2024-06-28",
+        "2024-07-31",
+        "2024-08-30"
+      ]
+    },
+    {
+      "name": "second-and-fourth",
+      "args": [
+        "2024-01-08",
+        "FREQ=MONTHLY;BYDAY=MO;BYSETPOS=2,4;COUNT=8",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-08",
+        "2024-01-22",
+        "2024-02-12",
+        "2024-02-26",
+        "2024-03-11",
+        "2024-03-25",
+        "2024-04-08",
+        "2024-04-22"
+      ]
+    },
+    {
+      "name": "intersect-not-union",
+      "args": [
+        "2024-01-01",
+        "FREQ=MONTHLY;BYMONTHDAY=1,2,3,4,5,6,7;BYDAY=MO;COUNT=8",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-02-05",
+        "2024-03-04",
+        "2024-04-01",
+        "2024-05-06",
+        "2024-06-03",
+        "2024-07-01",
+        "2024-08-05"
+      ]
+    },
+    {
+      "name": "leap-day",
+      "args": [
+        "2024-02-29",
+        "FREQ=MONTHLY;BYMONTH=2;BYMONTHDAY=29;COUNT=3",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-02-29",
+        "2028-02-29",
+        "2032-02-29"
+      ]
+    },
+    {
+      "name": "negative-monthday",
+      "args": [
+        "2024-01-30",
+        "FREQ=MONTHLY;BYMONTHDAY=-2;COUNT=5",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-30",
+        "2024-02-28",
+        "2024-03-30",
+        "2024-04-29",
+        "2024-05-30"
+      ]
+    },
+    {
+      "name": "month-filter",
+      "args": [
+        "2024-01-15",
+        "FREQ=MONTHLY;BYMONTH=1,4,7,10;COUNT=8",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-15",
+        "2024-04-15",
+        "2024-07-15",
+        "2024-10-15",
+        "2025-01-15",
+        "2025-04-15",
+        "2025-07-15",
+        "2025-10-15"
+      ]
+    },
+    {
+      "name": "until-inclusive",
+      "args": [
+        "2024-01-31",
+        "FREQ=MONTHLY;BYMONTHDAY=-1;UNTIL=20240430",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-31",
+        "2024-02-29",
+        "2024-03-31",
+        "2024-04-30"
+      ]
+    },
+    {
+      "name": "until-between",
+      "args": [
+        "2024-01-31",
+        "FREQ=MONTHLY;BYMONTHDAY=-1;UNTIL=20240429",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-31",
+        "2024-02-29",
+        "2024-03-31"
+      ]
+    },
+    {
+      "name": "set-count-before-exclude",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;COUNT=3",
+        [
+          "2023-12-25",
+          "2024-01-03",
+          "2025-01-01"
+        ],
+        [
+          "2024-01-01",
+          "2024-01-02"
+        ],
+        100
+      ],
+      "expected": [
+        "2023-12-25",
+        "2024-01-03",
+        "2025-01-01"
+      ]
+    },
+    {
+      "name": "duplicates",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;COUNT=2",
+        [
+          "2024-01-01",
+          "2024-01-03",
+          "2024-01-03"
+        ],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-02",
+        "2024-01-03"
+      ]
+    },
+    {
+      "name": "limit-after-sets",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;COUNT=8",
+        [
+          "2023-12-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-01-02"
+        ],
+        3
+      ],
+      "expected": [
+        "2023-12-31",
+        "2024-01-03",
+        "2024-01-04"
+      ]
+    },
+    {
+      "name": "zero-limit",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;COUNT=3",
+        [],
+        [],
+        0
+      ],
+      "expected": []
+    },
+    {
+      "name": "all-excluded",
+      "args": [
+        "2024-01-01",
+        "FREQ=DAILY;COUNT=2",
+        [],
+        [
+          "2024-01-01",
+          "2024-01-02"
+        ],
+        100
+      ],
+      "expected": []
+    },
+    {
+      "name": "weekly-position",
+      "args": [
+        "2024-01-05",
+        "FREQ=WEEKLY;BYDAY=MO,WE,FR;BYSETPOS=-1;COUNT=6",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-05",
+        "2024-01-12",
+        "2024-01-19",
+        "2024-01-26",
+        "2024-02-02",
+        "2024-02-09"
+      ]
+    },
+    {
+      "name": "monthly-duplicate-position",
+      "args": [
+        "2024-02-05",
+        "FREQ=MONTHLY;BYDAY=1MO;BYSETPOS=1,-1;COUNT=4",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-02-05",
+        "2024-03-04",
+        "2024-04-01",
+        "2024-05-06"
+      ]
+    },
+    {
+      "name": "weekly-bymonth",
+      "args": [
+        "2024-01-01",
+        "FREQ=WEEKLY;BYDAY=MO;BYMONTH=1,3;COUNT=9",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-01",
+        "2024-01-08",
+        "2024-01-15",
+        "2024-01-22",
+        "2024-01-29",
+        "2024-03-04",
+        "2024-03-11",
+        "2024-03-18",
+        "2024-03-25"
+      ]
+    },
+    {
+      "name": "week-start-MO",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=MO",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-07",
+        "2024-01-24",
+        "2024-01-28",
+        "2024-02-14",
+        "2024-02-18",
+        "2024-03-06",
+        "2024-03-10",
+        "2024-03-27"
+      ]
+    },
+    {
+      "name": "week-start-TU",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=TU",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-07",
+        "2024-01-24",
+        "2024-01-28",
+        "2024-02-14",
+        "2024-02-18",
+        "2024-03-06",
+        "2024-03-10",
+        "2024-03-27"
+      ]
+    },
+    {
+      "name": "week-start-WE",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=WE",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-07",
+        "2024-01-24",
+        "2024-01-28",
+        "2024-02-14",
+        "2024-02-18",
+        "2024-03-06",
+        "2024-03-10",
+        "2024-03-27"
+      ]
+    },
+    {
+      "name": "week-start-TH",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=TH",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-21",
+        "2024-01-24",
+        "2024-02-11",
+        "2024-02-14",
+        "2024-03-03",
+        "2024-03-06",
+        "2024-03-24",
+        "2024-03-27"
+      ]
+    },
+    {
+      "name": "week-start-FR",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=FR",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-21",
+        "2024-01-24",
+        "2024-02-11",
+        "2024-02-14",
+        "2024-03-03",
+        "2024-03-06",
+        "2024-03-24",
+        "2024-03-27"
+      ]
+    },
+    {
+      "name": "week-start-SA",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=SA",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-21",
+        "2024-01-24",
+        "2024-02-11",
+        "2024-02-14",
+        "2024-03-03",
+        "2024-03-06",
+        "2024-03-24",
+        "2024-03-27"
+      ]
+    },
+    {
+      "name": "week-start-SU",
+      "args": [
+        "2024-01-03",
+        "FREQ=WEEKLY;INTERVAL=3;COUNT=9;BYDAY=WE,SU;WKST=SU",
+        [],
+        [],
+        100
+      ],
+      "expected": [
+        "2024-01-03",
+        "2024-01-21",
+        "2024-01-24",
+        "2024-02-11",
+        "2024-02-14",
+        "2024-03-03",
+        "2024-03-06",
+        "2024-03-24",
+        "2024-03-27"
+      ]
+    }
+  ]
+}

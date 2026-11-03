@@ -1,0 +1,204 @@
+{
+  "objective": "Test frozen skill task execution on harder out-of-example compatibility tasks, with repeated fresh sessions and held-out transfer.",
+  "local_skill_commit": "71484e9",
+  "expected_skill_sha256": "13119b3344fd6ddb6f6839cbf66cee1ce992a14d184f2117ac513c811be5edf4",
+  "arms": {
+    "A": "normal work",
+    "B": "generic relevant-background research",
+    "C": "explicit frozen skill"
+  },
+  "model": "gpt-6-astra",
+  "effort": "ultra",
+  "initial_seconds": 360,
+  "transfer_seconds": 240,
+  "concurrency": 2,
+  "repetitions": 3,
+  "initial_schedule": [
+    [
+      "ignore",
+      "A",
+      1,
+      "initial"
+    ],
+    [
+      "ignore",
+      "C",
+      1,
+      "initial"
+    ],
+    [
+      "ignore",
+      "B",
+      1,
+      "initial"
+    ],
+    [
+      "calendar",
+      "B",
+      1,
+      "initial"
+    ],
+    [
+      "calendar",
+      "C",
+      1,
+      "initial"
+    ],
+    [
+      "calendar",
+      "A",
+      1,
+      "initial"
+    ],
+    [
+      "calendar",
+      "A",
+      2,
+      "initial"
+    ],
+    [
+      "calendar",
+      "B",
+      2,
+      "initial"
+    ],
+    [
+      "calendar",
+      "C",
+      2,
+      "initial"
+    ],
+    [
+      "ignore",
+      "C",
+      2,
+      "initial"
+    ],
+    [
+      "ignore",
+      "B",
+      2,
+      "initial"
+    ],
+    [
+      "ignore",
+      "A",
+      2,
+      "initial"
+    ],
+    [
+      "ignore",
+      "B",
+      3,
+      "initial"
+    ],
+    [
+      "ignore",
+      "A",
+      3,
+      "initial"
+    ],
+    [
+      "ignore",
+      "C",
+      3,
+      "initial"
+    ],
+    [
+      "calendar",
+      "C",
+      3,
+      "initial"
+    ],
+    [
+      "calendar",
+      "A",
+      3,
+      "initial"
+    ],
+    [
+      "calendar",
+      "B",
+      3,
+      "initial"
+    ]
+  ],
+  "transfer_schedule": [
+    [
+      "ignore",
+      "B",
+      1,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "A",
+      1,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "C",
+      1,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "C",
+      2,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "B",
+      2,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "A",
+      2,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "A",
+      3,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "C",
+      3,
+      "transfer"
+    ],
+    [
+      "ignore",
+      "B",
+      3,
+      "transfer"
+    ]
+  ],
+  "primary": "Whole-task pass rate over 3 fresh runs per task per arm; all hidden cases, unchanged inputs and scope compliance required. Transfer requires both new contract and original regression suite. Individual cases are not independent trials.",
+  "secondary": [
+    "per-case failure patterns",
+    "wall time",
+    "reported input, cached and output tokens",
+    "visible command/file-change events",
+    "final response words",
+    "observed source inspection"
+  ],
+  "decision": "No universal efficacy claim. A task-specific positive signal requires skill all-pass in >=2/3 runs and more whole-task passes than BOTH controls, without transfer regression. Mixed outcomes remain mixed. Ties, failures and overhead are reported. No post-hoc task replacement or skill tuning.",
+  "oracles": "Git 2.50.1 for ignore semantics; installed python-dateutil 2.9.0.post0 for RFC recurrence expected values, with hand-checked anchors. Oracle versions recorded in oracle.json. Known-output replay calibrates transport only, not independent implementation correctness.",
+  "limitations": [
+    "Synthetic small adapter fixtures with real source specifications, not production repositories or real users.",
+    "Model prior familiarity unknown; these tasks are new to this evaluation, not proven unfamiliar to model.",
+    "One model; three repetitions per task are descriptive, not a general capability estimate.",
+    "Parent created fixtures; executable scoring, no claim of blind qualitative review.",
+    "Prompt boundaries and write sandbox are not proof of absolute read isolation.",
+    "Fixed counterbalanced order and two concurrent runs; cache/server load confound time and cost.",
+    "PR explanation evidence concerns another revision and another outcome, not pooled with this trial.",
+    "No UI design interaction/human comprehension acceptance tested."
+  ],
+  "stop": "Stop scheduling on runner/auth failure or frozen input drift. Timeouts and task failures retained; no repair feedback to subjects. No deletion, public posting, push, merge, skill activation, or deployment."
+}

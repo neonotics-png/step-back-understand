@@ -1,0 +1,177 @@
+{
+  "group": "ignore-transfer",
+  "passed": 11,
+  "total": 12,
+  "all_pass": false,
+  "results": [
+    {
+      "name": "nested-reinclude",
+      "passed": true,
+      "expected": [
+        "a.log",
+        "src/a.log",
+        "other/keep.log"
+      ],
+      "actual": [
+        "a.log",
+        "src/a.log",
+        "other/keep.log"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "relative-anchor",
+      "passed": true,
+      "expected": [
+        "src/build/",
+        "src/build/a"
+      ],
+      "actual": [
+        "src/build/",
+        "src/build/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "blocked-rules",
+      "passed": true,
+      "expected": [
+        "out/",
+        "out/keep.txt",
+        "out/sub/",
+        "out/sub/ok"
+      ],
+      "actual": [
+        "out/",
+        "out/keep.txt",
+        "out/sub/",
+        "out/sub/ok"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "root-reopens",
+      "passed": true,
+      "expected": [
+        "out/a",
+        "out/sub/a.tmp"
+      ],
+      "actual": [
+        "out/a",
+        "out/sub/a.tmp"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "depth-precedence",
+      "passed": true,
+      "expected": [
+        "x.dat",
+        "a/b/x.dat",
+        "other/a/x.dat"
+      ],
+      "actual": [
+        "x.dat",
+        "a/b/x.dat",
+        "other/a/x.dat"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "sibling-isolation",
+      "passed": true,
+      "expected": [
+        "left/a.tmp",
+        "right/a.log"
+      ],
+      "actual": [
+        "left/a.tmp",
+        "right/a.log"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "own-directory",
+      "passed": true,
+      "expected": [
+        "foo/",
+        "foo/a",
+        "foo/sub/a"
+      ],
+      "actual": [
+        "foo/",
+        "foo/a",
+        "foo/sub/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "tracked-under-parent",
+      "passed": false,
+      "expected": [
+        "cache/b.txt",
+        "b.tmp"
+      ],
+      "actual": [
+        "cache/",
+        "cache/b.txt",
+        "b.tmp"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "nested-wildmatch",
+      "passed": true,
+      "expected": [
+        "src/temp/",
+        "src/temp/keep",
+        "src/x/temp/keep"
+      ],
+      "actual": [
+        "src/temp/",
+        "src/temp/keep",
+        "src/x/temp/keep"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "nested-dir-v-file",
+      "passed": true,
+      "expected": [
+        "src/cache/",
+        "src/cache/a"
+      ],
+      "actual": [
+        "src/cache/",
+        "src/cache/a"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "duplicate-tracked",
+      "passed": true,
+      "expected": [
+        "b.tmp",
+        "b.tmp"
+      ],
+      "actual": [
+        "b.tmp",
+        "b.tmp"
+      ],
+      "input_preserved": true
+    },
+    {
+      "name": "empty-root",
+      "passed": true,
+      "expected": [
+        "a/b/1.log",
+        "a/b/x/2.log"
+      ],
+      "actual": [
+        "a/b/1.log",
+        "a/b/x/2.log"
+      ],
+      "input_preserved": true
+    }
+  ]
+}

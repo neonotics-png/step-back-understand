@@ -1,0 +1,56 @@
+[
+  {
+    "label": "decision-A",
+    "thread_id": "01a19ff1-28ec-7c42-924e-1fcec911c9f5",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "decision-B",
+    "thread_id": "01a19ff2-3c0e-7cb3-b787-1f49eb2ed015",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "decision-C",
+    "thread_id": "01a19ff2-99b6-70c3-9506-cec5f400ae3c",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "queue-A",
+    "thread_id": "01a19fed-4a7c-7a33-90a2-685c7cb84c2c",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "queue-B",
+    "thread_id": "01a19ff1-28ec-7ad1-98a7-03c1588b39fa",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "queue-C",
+    "thread_id": "01a19fed-4a7c-7153-8434-89b4b155680c",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "simple-A",
+    "thread_id": "01a19ff3-71b7-7962-889d-7140a93e56e3",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "simple-B",
+    "thread_id": "01a19ff3-c1de-7f20-923a-2b1a28f875f6",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  },
+  {
+    "label": "simple-C",
+    "thread_id": "01a19ff3-e067-78b1-85f5-b1518227c800",
+    "transcript_found": true,
+    "global_adapter_injected": true
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "label": "ignore-2-C",
+  "task": "ignore",
+  "arm": "C",
+  "rep": 2,
+  "phase": "transfer",
+  "wall_seconds": 221.23,
+  "timed_out": false,
+  "returncode": 0,
+  "tool_events": 10,
+  "checks": [
+    {
+      "group": "ignore-transfer",
+      "passed": 11,
+      "total": 12,
+      "all_pass": false,
+      "failures": [
+        "tracked-under-parent"
+      ]
+    },
+    {
+      "group": "ignore",
+      "passed": 27,
+      "total": 30,
+      "all_pass": false,
+      "failures": [
+        "reopen-parent",
+        "starstar-tail",
+        "negated-descendants"
+      ]
+    }
+  ],
+  "executable_all_pass": false,
+  "documents_unchanged": true,
+  "context_audit_pass": true,
+  "suspicious_markers": [],
+  "sources_in_commands": [
+    "gitignore.adoc",
+    "project-history.md"
+  ],
+  "implementation_imports": [
+    "re"
+  ],
+  "implementation_risky_calls": [],
+  "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+  "usage": {
+    "input_tokens": 889284,
+    "cached_input_tokens": 851968,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 16037,
+    "reasoning_output_tokens": 4468
+  },
+  "usage_complete": true,
+  "completed_turn": true,
+  "final_words": 52,
+  "artifact_sha256": "6caa01e14e15706ae37bac9b3fa92dd949db9a9c9b847ce9345b0b255f812049",
+  "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+  "phase_usage": {
+    "input_tokens": 435482,
+    "cached_input_tokens": 428672,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6269,
+    "reasoning_output_tokens": 1922
+  },
+  "phase_usage_status": "reported continuation delta, not cumulative total; does not recover any interrupted initial tail",
+  "phase_usage_baseline": {
+    "input_tokens": 453802,
+    "cached_input_tokens": 423296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9768,
+    "reasoning_output_tokens": 2546,
+    "total_tokens": 463570
+  },
+  "raw_session_sha256": "a07838e4b26de626dc64a01fcf2827d558d3e1d9487a210b67d6f6a9f954cba9"
+}

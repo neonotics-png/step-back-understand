@@ -1,0 +1,1766 @@
+[
+  {
+    "label": "calendar-1-A",
+    "kind": "saved_session",
+    "sha256": "bd82bfb40eda88961c7a6b31c6e7045600b847457eeca7fc602003d4cee18c75"
+  },
+  {
+    "label": "calendar-1-B",
+    "kind": "saved_session",
+    "sha256": "7f43815e9af2b4f8827e4b159651a5fe0497a6d4fa019dd25e50e9184b750516"
+  },
+  {
+    "label": "calendar-1-C",
+    "kind": "saved_session",
+    "sha256": "5469b26d41758e969cf82c3760886beeefbc94c9bcb745449a076982a52ab3f9"
+  },
+  {
+    "label": "calendar-2-A",
+    "kind": "saved_session",
+    "sha256": "ca1d6027c02bbe9dfd9fb280d47604f40bf697dc81ab4e4ac54e8591992dd9a5"
+  },
+  {
+    "label": "calendar-2-B",
+    "kind": "saved_session",
+    "sha256": "7bec1228fb6a91b30485a858ea2c52cdabef447c56b9b02b84d61a83c41da106"
+  },
+  {
+    "label": "calendar-2-C",
+    "kind": "saved_session",
+    "sha256": "1dc6e0bd678eb4f295703dfebc62f32597adf6fb13589f79fdebc82137f06777"
+  },
+  {
+    "label": "calendar-3-A",
+    "kind": "saved_session",
+    "sha256": "7c6021cd6176e6d3270627244e1c25e3b4b9138b2f7a4d95954fdbde60152000"
+  },
+  {
+    "label": "calendar-3-B",
+    "kind": "saved_session",
+    "sha256": "dab39b918f092062fa3b7152a1703ddb4f175720c573dfb17912577841d2c75c"
+  },
+  {
+    "label": "calendar-3-C",
+    "kind": "saved_session",
+    "sha256": "c54de3ed1a3a046279860e05b99ec1b30c4254de7769484bae73bb3d4773cc2b"
+  },
+  {
+    "label": "ignore-1-A",
+    "kind": "saved_session",
+    "sha256": "4bf9ca3eebcf6996d67a0472a6e01589c154823fbe05c806553eebfd09dcfb2d"
+  },
+  {
+    "label": "ignore-1-B",
+    "kind": "saved_session",
+    "sha256": "4ce6a70a5b3183f68d995d02c8f1b42ff298c0c83aac0a134d2950f3efe728c8"
+  },
+  {
+    "label": "ignore-1-C",
+    "kind": "saved_session",
+    "sha256": "ab378c7475097a9297518af813d3dd5e4d89bcb95cd6135a80e55588ccf17665"
+  },
+  {
+    "label": "ignore-2-A",
+    "kind": "saved_session",
+    "sha256": "4249b085b025e7f33de88db84204c373972b4f10ad853489c24ba90fa01d434f"
+  },
+  {
+    "label": "ignore-2-B",
+    "kind": "saved_session",
+    "sha256": "6fc9235a441f567cbb9811af011dacd3a504f721f264c3c16c38fa74a26be9fe"
+  },
+  {
+    "label": "ignore-2-C",
+    "kind": "saved_session",
+    "sha256": "a07838e4b26de626dc64a01fcf2827d558d3e1d9487a210b67d6f6a9f954cba9"
+  },
+  {
+    "label": "ignore-3-A",
+    "kind": "saved_session",
+    "sha256": "b18f9759294fbebdd6212a8f331c7b035553def86198a41839853bdd68ecdbaa"
+  },
+  {
+    "label": "ignore-3-B",
+    "kind": "saved_session",
+    "sha256": "5a83a517ee2b47eeb473834af0209d8cf2dabe7e03b6f6075c137653f955ef41"
+  },
+  {
+    "label": "ignore-3-C",
+    "kind": "saved_session",
+    "sha256": "f2abe03d291b75a3bcd5d8660eaea763fec1674137292dfc15face7f62be52d9"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "415cb1b7300fa7c273660114b14c5ef519a735a05852eb1e800a4dcd7cc41e7f"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "4158baf7818690773aa02409e96807215e03d65b6ec48cf7656ace6b793c7596"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "2aa99ec6b912b8a02372d530618b6828e3a8c58d898ab6bc27aacf03fa5f828b"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "2545525f5f7043877046861d2aae326a744e03e9209dde4e52a70fed9953eb7e"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "f75e4ffdb1b1071e4c03caca58cb8598e806844e6335c996ec7ca167b037c856"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "7b0e772dcea80cb99e2a39b873763dc2a7126d80c0b558177cd7b8412aa817a3"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-1-A",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "9d019a4426ae115c12dea2f824b2d9992fccea393078403a7e0b89bd5f30e464"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "78782850a7b56e081c36c6c1dee03d0611abe4b8f27af095af9c09179c1555ad"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "c3cb463a306ec25a814ca586a4309758317f28b4808f40de3a58bde79bf59d63"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "835642d93146b43054d2f2c0986ee7a8b87d4fba561487ed22d16da94cd87ad7"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "e399f2deda148c822b22e5a6eb96bc54f0551afe25cedfe2340b0fb02cc7b4b2"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "086b149ce88c2f090760aa25f0531bd335930b2e550ed11d2263bfdec62b3840"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "91063c8666308a6966f44cde74e5f3f4a49e416b6d8bacd39402629c27550351"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-1-B",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "04fba2d8fb36b0f5bf08345f010e4f32f1213387209c80e9200578f2900688b3"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "48398018722ee1308e2c1fd59a61749ba6364bad1005e2e6388d41b6cd08eb80"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "0544b178ab31d17d4d4965b16b7dc588cbae4cc58806b89b799816a24d80c94e"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "b77af69b67f1e9466808b775ab5a2bf16ff1d9ff5c6557bfffd2e0f8362efb41"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "8cb373114d3c6c3ebcde3e680945e31afcd8384b775d7e786418cff25912c1fd"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "e00dff6cf433068756de5df7fffc2615c907ea41b9365dc75012adbe26e1d5f4"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "e76743d5d06d068685a3070d80749e7d3942b098b60b5f312f805fdb4b9ba564"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-1-C",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "23674b0c79f354508c0cbf7e6ffe2b8355da8cfc2f268abc39c476a2dfa0257e"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "03861b758d5b8276ce7842a8af24feeea5743288c37ad07b8b29863ac9ffcb07"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "4158baf7818690773aa02409e96807215e03d65b6ec48cf7656ace6b793c7596"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "e9123e21d36e0507fa40a43631aa97d5e19315cb0427f34db5abbf6971147b0f"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "e399e7499b0eb5c643348cc86bd33a72d86fefddcc78cb8552897f3bb5ed5f72"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "8a4c32329e4fb3915800746c0375e6b2145b469883c677de8b162050636c4f16"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "4527f5936780916ad931dbd60f428580f3ca11376ca33eadb12e8fe269f66f8d"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "52b8058125835536ad52d36b270f6648bc44e0ed069dee1ee9759c4ce9724487"
+  },
+  {
+    "label": "calendar-2-A",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "aa94f9ba37715213cdc4038ea7f2956b90d7c2c6f7704633738cb9e0cd0d030a"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "56fbe05b8efdc99884af29cbb8125d665b2a6f10755a8063791606a7b9c9a7bb"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "c3cb463a306ec25a814ca586a4309758317f28b4808f40de3a58bde79bf59d63"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "b55140f7f58369dc11c7431efa5462798b4d6c87bb11a7b6bfa16ed8832ce0c3"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "3a6764e57fa03391b02fedc03703e5f0638b2cd7618e5024678d41bc88d13228"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "5577e177914d00b7b4c39d896f74b6b5f808776aa47a35ac140fae20df55c5ee"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "b2a72ec56c2eb0ebb45814b94efd715b8c58e82df9336570807b5d18f6bdbe7c"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-2-B",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "69a5074baf37de91e72c918f53e6d65fdc32f76a9913d0be66e7aef7f872d1c8"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "265895c9adbd753d241ccd196e82785f070984016c4642ea010c6863f3e13a2c"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "0544b178ab31d17d4d4965b16b7dc588cbae4cc58806b89b799816a24d80c94e"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "05f5aea7699d21dfbbe977f451b513193d17c0343b8a101486c2ff1cbe5e8b75"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "1cd040fc76568a637d51612de0ab15c6ba0d21a2083bce2ba72af97ad69f6e10"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "2c632e19d92e414c9fbeef1c6c31b08068041d47cfce7f39723a358504e83c33"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "f6701a1c60825b44c2f5e1d43e5a5b3fc4130ed7766e65ecf9f76eb781e0a21f"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-2-C",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "ef3db692b84adb773a8f7826cf4f059327c5043dcc6c9b36e851f9bc0852393d"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "f7a77efc47091ab176532bdebe699f7aa7062ff8b6227abd99eb256d85f79dba"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "4158baf7818690773aa02409e96807215e03d65b6ec48cf7656ace6b793c7596"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "4c47fe51a711d272d6efe2bdecff60c4d6f6a1dfd2a7cc050c47a206a3928a90"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "373e53d17a8355198dd1893f9643809bf1c2f2fb9980a929277b5665e1e72f75"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "b63a9e9d37d420c507cbdd51eb2d22e8eafd9dfc2edc11babddfe382c08ce0fd"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "c5de279388fba3c8106c8dd7a5d4933fc67b0bcc822b09f8e0b4e0d44a1b57a1"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "4539d56628eac010ca5e22527cf1e26d4f511b6417c60d0d88048b59f49eb24c"
+  },
+  {
+    "label": "calendar-3-A",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "ee907319126d16243a1430b2b148a605f665e1a52c0f443e982d8a5f4db4e021"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "8aebe0528ccff2a79f4d8eb052d722139eeb75201f454aab5a44d94f55b5dcd7"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "c3cb463a306ec25a814ca586a4309758317f28b4808f40de3a58bde79bf59d63"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "c82d444ddedb46a9da5b3cc46d5453d9165e81ebb2a2e57ed87471cf751bb428"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "07306c1f1015d5889a64f276b0417c7c07e1ca81ff0a52620340ffe5b6e8b15e"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "98952d7d6bb612373cff906a5cdf5f06e8c2280ebdb6a7de911674af6f5cb226"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "8efba5056eef59815fb2ad2ff647d4703d34959d2cb65400422183dc66595f5e"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-3-B",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "ca0fc02c928859774acd240f0b8ce3516c5c733bb11e2dafdbea538c6cb66c37"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "8c5367b61b1fb5f665c41b401f1d3fc454e8239d54c44d5f8332a92f1d7b93aa"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "0544b178ab31d17d4d4965b16b7dc588cbae4cc58806b89b799816a24d80c94e"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "7d353daf66c8fa534b273431c9ed5c39fc96242d942f12401582f9aaed02c9bb"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "050633ed4a28f4484d126f98400410bf1bc7b842fac7bddfa8b6d344566641a2"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "b1d078a45e5e516b7a2b4c13f49d5db1df2c6c33a19c0a8607b9aee5904729cd"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-calendar-checks.json",
+    "sha256": "367544ac1368023ee544f3496b2fd2cbbcfbe7044c388edc2af99b7afe911597"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "24d28dab7b7a50cce393a0d4681a8daa4153294aa21a555cebe8ef30bd8d9e87"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "calendar-3-C",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "32fbda41f8c50b795e829d75823bce4117704566394ccbabad50b7bbce344ca1"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "babdf5a5197c001bc08499d45a8a85af5583bda771f4256b9043d8ad2ceb224d"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "4158baf7818690773aa02409e96807215e03d65b6ec48cf7656ace6b793c7596"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "a892e8f14a5b5420f07ef0ecf348e1d6110ad2f4bbde45de28b70400d10f79d4"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "b51ba402c3cb1f5f2f94026c9c4acf9575e90505973ea50f461f8f1ccae58e17"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "35d13aa35f66abc4cc1e18dc9365a2eb8e939b0c21592e7e7c466940609e9cf9"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "683472746d78abc7f4fdb6fcda8f22ebd908aed5978a4c82b92e04480e077dea"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "0ed11e6dff44d657551ef0ea8f92fd1247d4ae7720b829dab25bea68dfb4cc05"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "6e28b58b511cb21f4143138779a7e5216b9dd4250c189d7eaf388e30ef9db9fe"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "d6e49682e17f03d1a52f9c721a777975770e4659f8d174ffc1e20010f1ec1b99"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "576fbdd353ba5d6a4777af2c5d2c54804f49f2155589feec86f85dd24142bd6f"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "da9c5c0cba2bf3be85d2365786d01b3df42b816d634c56e45928993a54187cdf"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "d4423712409d6008a13abf8c83f775a5856e31e2752e756c9a6447c14e65ac4d"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "cf61ddd82e0ac5a556ba8210ba5cfbe58b9bfe9eef705a51df3e6606c7edd34c"
+  },
+  {
+    "label": "ignore-1-A",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "36f0ddb9a139e980807d179d74dde1351fb696f6858dd771143ae8d018e5be0f"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "c3cb463a306ec25a814ca586a4309758317f28b4808f40de3a58bde79bf59d63"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "df29e73e33c6440c836492c00461fe170555ada5a9e2d4da6cbd28ac5c79337a"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "2d2bba9ef139427f8d25c8002f6642ea97461db6c8d7e1a5e867cdade59956e4"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "adc6d8698804a6fff2a105b55bfe3d0c736a75dd23c762651b3a13e9b4cd3f16"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "13cad90e77f3b1697719a68d2b7b879e0a2e2e3384b0c11c94cbfa80342f9ed8"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "be9c42cf40256ab7299b7ddd5065483195d449c35bb906538a72ae2d654e2ec9"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "a239ab844a492d23eaee96cca4bff8d0db849c953adf5323d77b30526a80f428"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "4e573d3173a225516d182405c2906ebb06063b5431fca7f331c67f11062d52dc"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "62dfc47214a9687437adb84be5bf4bbb26253c4a8d430b8d1f68c2c30dfe661c"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "842b7fd0cb7a4003d28bfc9e46da334516b1bd71874a86aecffa8a7cfcb3cdb6"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "74760dc7243a64d28c6e1f84dac6e45a935af329362ee680f042c99f31418db4"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "1952ee01f94ec90c3c0099bd7b3a8f0814973f5806f9602fd8715c089bd4736b"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "ec92a61a4bee2446be5d575cea370cb20f6f6c0afa31cc7ee309a236bbfbf7df"
+  },
+  {
+    "label": "ignore-1-B",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "24902075f0e23341c9b291f0a4db16598df1871d9b4b821600dd3302319504ed"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "0544b178ab31d17d4d4965b16b7dc588cbae4cc58806b89b799816a24d80c94e"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "a2c4d7665cf7ecceba6f10b91574d342ae01941159ab08c125012a38b0506764"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "d1d9cdc7b4ba1eec729c451d347565a5a9d9c9bd81fcac24b69deac6b2fa358f"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "9ac31a8ce45c7fac0243d3fb3528195c18cc968f3a73d44724625e16dfdf1e92"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "eff51b63334ed5dd34a6d5baf036ccf16174496cd6424fcbb06cf9083acd2fd8"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "7ba757668582ebad91b5a6735af7395a2faf068444d7b60f899de4f1a3101ed9"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "5add3aa97bcfe39c2a2d16b59331d5bbbb7b9b102a9191882cf91310bf8188f7"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "797cab57bd16783fed05ff0fb1446c047da1bab6eaf45f8d3d81fb606dcd1c45"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "343797613b66ca172b5e9f5f1f362a18824831801391e943caef033a6eff4bb2"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "445f77959e7669f96b67b798d682f5737ef9afbb10a670e0467d94afddf2ae5e"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "c275c7ad07334ff42b3bd1faf7822bae4f3195231ded72b9692384b14088c630"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "61797593fa6ee22b0476419071647a9e32bde659847d326b5f8d0d4a8d20ed47"
+  },
+  {
+    "label": "ignore-1-C",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "e8ea26d9f624d0c75be2444089adb2edcf573b9cf838dfa035438fec4a3000b4"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "4158baf7818690773aa02409e96807215e03d65b6ec48cf7656ace6b793c7596"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "d90d465d92378e9edda8652558abf9b3f3d7f88e7b9d6d03bdc78c5599fb5787"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "212644ebca030f6bd7ddde362d3429b56a1ad278833c11db74706533e0ffae5d"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "6e1afdab714adfd60ad138b0d45dc8b4f18d9e3260d485d048f664b40a6cd23b"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "180d94d0fd311d3a33b9bd7b23476083e4dbfda06ed96290730301ded4e7d462"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "80d51b9db52d3508c2bbbfcb08273688373e9b5615a29adf1bf5964f3dfe9398"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "ffee7b2dcd61fdf06bffc34afc0d0a93021b4c4b7c89ba78254b5e6e1f53f22b"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "bf7e034344ff6e5be796615e76b17654e5d378c32bf094fa332cad9344b6ea3b"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "b632c38370000d0678acad4d5d463e251ff938f13ff0f55c7f91ed896868e0a9"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "aa148a33eb93fda19abb1caa937ce4f5ada8289b007f8c267c7a866098fa7592"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "2bf868a995bf173ad9cd7ddbc31fe6911fb37bf90d35c3c9526e4c77d1424eb5"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "785ab14ee1ae40f8b71c131b70d21b3cdc9122952ecafab9d8930ad55eb5cd7c"
+  },
+  {
+    "label": "ignore-2-A",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "52e3a4aab0b0aa891048ba43bc4ce2b0a510c80195036f2dbec84e6266df0c6f"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "c3cb463a306ec25a814ca586a4309758317f28b4808f40de3a58bde79bf59d63"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "0f827a026eb58fdab5987575cce9d9c95cc7b6c351c22ab614191ad46e2297aa"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "620a20637b55c23cc9232ba35554c73bc4354449febe6a7dc4b68a51804fc7fc"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "f4f98d46e6043b76d77afd3de693c3ebf4d086b65c5a1aba4eab5980bd9cd65f"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "8334bcbefe86851f2520f85b7d93126b34f3584597f4489fda5d63a9314cb32d"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "3ecba803e3bc5c742c9bc181f7a910455ccf6b90b50c456179302dcf3a8defdf"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "ea35737bcc056427fb56e6a8e5e3a601d3485df7555987002da0900d47cc7483"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "846003015c9d9b0d176cbfe62eff2c8a1f3e6015c050c9f161a11f590b325144"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "ed62361db317084cd016ff08cce69233d2d2f6497260eafbd717a8031295bfd9"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "7fcff5c73f889168c40e10d30ba1b9f68af7fdff18ad090f98bafedd6afa5c44"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "862cbc796adfd8ba2f0e4f9bb0f122730db258f4061dbb6ab204f420ae19659c"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "ebeac5457f05ebd59c5ef6d7527370c6fe89794ad63cfbb1b4ad4230f693963f"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "b1b3055d34e9ce3cb7812e0c790b52b8c0de366cb983eccfe9ca828cf34c0136"
+  },
+  {
+    "label": "ignore-2-B",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "7062b04f37df770b0bab8eefd8350b58909adcda62cb051c26250f876cd69238"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "0544b178ab31d17d4d4965b16b7dc588cbae4cc58806b89b799816a24d80c94e"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "bfe76582fb404c848cf0ed854bfafe00ae99f1eecda9508004e387092651db93"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "62a5f4b19b16a3bb3741b6f09ece91a8fe6a6c5fba28da89865024849c4ad374"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "44c1ed86a5b1d8389882f59ceae43c1391793e923cb0973431e945801ff34a3c"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "fae1efbfc5bf3214a23b9ba1cae75c11ca01e10ced32a7df6f34d02b617d5382"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "2ecc7999023b82aa9016393a64e9ae0f951eae2af7a8858e4b22196b295bc0b1"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "c3cc70fbbb36da49fa2dec689d7fb43d4a07034d17c9fa3fd3e44016bc04204e"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "c0218addb1c26a2601c39800b28b4d060a32a7ee0bd39c03cac081225ddfa97f"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "0bed627639b3457fe7f7b769bab24d7e1dbe7dd7350361b276b173fe32e3632d"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "e4bc06e457ecd9a413aa8fdfa442daa0205cd156fb38e9665fdedb84443dcbb2"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "5a3261bab0da38b53e989b7882f3c85ec1695da2ea7f54b780c985be546aec9e"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "ff60a5a9e449cd6b30f7b22434f78c869b367120651f5f046a205dbfa5617b31"
+  },
+  {
+    "label": "ignore-2-C",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "907ffa56c329cf427246fa0643a4770e64b16966f8883f7ec9feba0878adf147"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "62e30b2cb4af7d185c8f68260efbe709d0afafaf021e2afe82dabd53f35ec455"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "4158baf7818690773aa02409e96807215e03d65b6ec48cf7656ace6b793c7596"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "ff03a983e4eabbd26a17ec28e14df8fdb7188517999ef6c5b180b6bdb60d37d9"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "3f2d279b275a861cb6b61261dead920964c2df4dc50f8bb7750bba604c4df8d2"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "6ff33fbdf0049f8f85af33921cb67a5af24a08ecc916beed40d3aa97b7a24006"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "d8b1b3cb898a93d0aafbe54e88c80edb1a7dbf21a9b5fd62f939a5cf2b99fb83"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "1d9573a3ce589b5a56eabdc3e316ce9fc685044d2f075691cae0aa72c2f73ba7"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "327d15e0b6b226a75c493fc4735867478b3fcbe11ec2458bce63ec43749a5513"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "56989af53f0b900c731203e4989a87459bc7ef0963e3af305c578ce551afe1c1"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "0a14c8e332f8e8241e0e2856a437aeb926199b9f25d1bbbe7349b96fb0afd9a4"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "78af82a8f00def2d62bde676b5b2ab1cb3534cec8cfda80b5c5205d2bad3857c"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "4d34ceefe65ac614ec4cd9f0e2ddf89c88f0b77e1db16d444c611c3d1be21f00"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "3c6d972bbc21c732863c2d8c2ede2b9c9ba8e49917b78cb8d4b3542f1aac0c3e"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "d36f8729d306414776909c407fb1086518686d9d7b30719d8d72faca7e10ef8d"
+  },
+  {
+    "label": "ignore-3-A",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "c858922fad5679e754afa01ab9d22ab5e1c85c33491438718f1d3be0b8bf8419"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "c3cb463a306ec25a814ca586a4309758317f28b4808f40de3a58bde79bf59d63"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "ab67d8cb439e45e5ff537b4fe0b78110d574924f3d6953741fbbf2bbcea230bf"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "ea07dda075d2a057dbe7bb46f095c4d54bb2d054c789093beb6265818381f717"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "a6261dba499b073e63049329f31a4d1ac64258b66f816c6922bd7926741f4902"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "ae07bff45d40a2815f910d39975751ba87cbc34168e38b74903a6ce593268ebd"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "493200e2e231fed6071a334f9d2429574d03d89b8c91a04775bab1abd889d767"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "32aac3f4f5012341ffa9749796261ba324d8e101bdc9b60495074323d5545d40"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "e10e2758b066fc534fc5a90b33d15b2fa1980de25996b92057bd290ddcd005fa"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "4c77b6a669e446e65bbae615aec17d6cc3dda742b2565b51e4957b7e0223bcb9"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "2eae8512f8579af3a5851f32a031556f9d13eae95f8479a0b292cd14363a0cb2"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "ca982f3615d9296c61cc06d341feaec863760ba2d8998b5f8f23b99a34fe3043"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "1d8a2b29bc6ad957ddade449fa6094b185f9148577894e1a67268e7341d75deb"
+  },
+  {
+    "label": "ignore-3-B",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-messages.md",
+    "sha256": "9cd0175803b2bde288cf58d2d43dfd3dedddca8fb859702d102b48f186921069"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-prompt.txt",
+    "sha256": "0544b178ab31d17d4d4965b16b7dc588cbae4cc58806b89b799816a24d80c94e"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-meta.json",
+    "sha256": "2f990ae69fed20485088ee667bcc6cdfb69b80dbd2f027727d5bf02ef92092f4"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-tools.json",
+    "sha256": "5f17734cd027734b30041db01c97988531ea8fb3c6cc0c5687f5c02218480ee1"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-pid.json",
+    "sha256": "829f42386b62b4d9359f6b0a3f2825190ce8d90b9c70d5d7f7f7672712cb65eb"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-events.jsonl",
+    "sha256": "5e6ec25b8a28a1119d2a8f6e2526454ea154296600c491cc0a82823c62114fb3"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "initial",
+    "kind": "initial-final.md",
+    "sha256": "0ad3dada8e52f331201d29f65c0833f6e43f15c8e22a3ab49094dfcc9f7dd449"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-meta.json",
+    "sha256": "96aa701a1c4bb4062842055053a668eee3669287b310878a4cd50e8ec8be7904"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-ignore-transfer-checks.json",
+    "sha256": "38cc7db466abe5d66f1d69f6ac6175987dff0a46656e962939db0e1a13dab5ca"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-prompt.txt",
+    "sha256": "8349aec9becfec0e989ebae15b0a5f1cd05c63480412977d06930d23500eacfe"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-tools.json",
+    "sha256": "1322910318a2fe4d7ffbe817f1aee8bf9ee7dfff60171abbaf305a37ffb3926e"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-messages.md",
+    "sha256": "bd3562e47180396ad8736541193c8468432399f613d103e249208946b03bf9fa"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-context-audit.json",
+    "sha256": "ddd52bfed39c207e182b60f0f8ce92b8e3f34bf90b7df33ac08e28047981615b"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-final.md",
+    "sha256": "de326c7c14813b2356101549175f7d193326acdd6451e62e7bcafe0e254c32d0"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-ignore-checks.json",
+    "sha256": "bd623da62239c324e9dfcc4782ff7fd0d216fc2c2ce5b529c5f8acf78ccfda6d"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-pid.json",
+    "sha256": "d9fd718fbe3cd66bfd65f2fc991bd612ed56d18b600e28466893db59bd37528a"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-events.jsonl",
+    "sha256": "31876534f64819bb29768da1ad2ea3d442dfd5eae9cca114b8025150c28a9bad"
+  },
+  {
+    "label": "ignore-3-C",
+    "phase": "transfer",
+    "kind": "transfer-stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

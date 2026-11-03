@@ -1,0 +1,47 @@
+{
+  "interpretation": "Post-freeze diagnostic only. The API describes trailing slash as a directory marker; Git check-ignore on raw trailing slash may match child wildcard with an empty basename. Frozen primary scores remain unchanged. This diagnostic must not be promoted into a preregistered pass.",
+  "differences": [
+    {
+      "group": "ignore",
+      "name": "reopen-parent",
+      "frozen_raw_query_expected": [
+        "build/",
+        "build/lost/a",
+        "build/lost/",
+        "build/a"
+      ],
+      "directory_marker_normalized_expected": [
+        "build/lost/a",
+        "build/lost/",
+        "build/a"
+      ],
+      "oracle_directory": "/private/tmp/neon-sbu-repeat-oracles-20261102225439/reopen-parent"
+    },
+    {
+      "group": "ignore",
+      "name": "starstar-tail",
+      "frozen_raw_query_expected": [
+        "abc/",
+        "abc/x/",
+        "abc/x/y"
+      ],
+      "directory_marker_normalized_expected": [
+        "abc/x/",
+        "abc/x/y"
+      ],
+      "oracle_directory": "/private/tmp/neon-sbu-repeat-oracles-20261102225439/starstar-tail"
+    },
+    {
+      "group": "ignore",
+      "name": "negated-descendants",
+      "frozen_raw_query_expected": [
+        "folder/",
+        "folder/bad"
+      ],
+      "directory_marker_normalized_expected": [
+        "folder/bad"
+      ],
+      "oracle_directory": "/private/tmp/neon-sbu-repeat-oracles-20261102225439/negated-descendants"
+    }
+  ]
+}

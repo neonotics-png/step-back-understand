@@ -1,0 +1,2 @@
+# Adapter provenance
+The first adapter was written around Python fnmatch because the preview accepted only basename patterns. The caller later began supplying whole tree paths and unmodified Git ignore files. There is no evidence the adapter implemented Git's tree traversal or wildcard contracts. The docs and wildmatch source are compatibility references, not proof that this Python code descended from that C implementation. Root-only scope is intentional in this task. No global excludes or tracked-file index is currently involved.

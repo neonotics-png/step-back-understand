@@ -1,5 +1,11 @@
 # Agent-work pilot — completed; no measured skill advantage
 
+## Isolation correction — follow-up audit, 2026-11-02
+
+All nine initial sessions also received the global Codex Adapter Rules from the normal Codex configuration directory. `--ignore-user-config` and `project_doc_max_bytes=0` did not suppress this. Direct session-envelope inspection establishes the injection; see `../2026-11-02-repeated-work/evidence/pilot-instruction-audit.json`.
+
+The recorded scores and timings are unchanged, but this was **not a clean unconfigured-agent comparison**. All arms had shared global operating guidance beyond the stated task corpus. Its effect on source study or performance is unknown, so earlier isolation language was too strong. The baseline should be understood as normal work under that global guidance, not bare Codex. The completed [frozen repeated comparison](../2026-11-02-repeated-work/REPORT.md) excludes two contaminated startup attempts and audits its saved contexts after dedicated-home and disabled-catalog preflight. It also finds no demonstrated skill advantage; its scoring limitations and deadline misses are reported separately.
+
 ## Bottom line
 
 The frozen `step-back-understand` skill did **not improve correctness or transfer over normal work or a generic background-research instruction in this pilot**. All three conditions met every frozen executable check and every manually reviewed decision requirement. Skill runs took longer than normal-work runs on each of the four measured phases. This is a narrow, ceiling-limited result, not proof the skill is useless or a general estimate of its overhead.
@@ -69,8 +75,8 @@ These are reported per-turn usage counters summed across each condition, not uni
 - Fresh-state task contracts do not establish migration safety or behavior when historical local credits and new remote effects coexist. Those are untested; do not infer whole-system equivalence from these checks.
 - Real unfamiliar repositories, design interaction adaptation, larger/noisy source corpora, repeated trials and cross-model generalization remain untested.
 
-## Recommended next experiment
+## Original next-experiment recommendation — follow-up now complete
 
 Do not tune the skill simply to win these saturated cases. Freeze a new set of unfamiliar, realistic agent tasks before running it, with sources that must be found and interpreted rather than notes spelling out the answer. Retain a strong normal-work baseline and generic-research control, changed-constraint continuations, a simple-task boundary, repeated fresh runs, randomized/counterbalanced order, and blind artifact review where executable checks are insufficient. A useful result would be reproducible better work under those conditions, with acceptable overhead—not a better explanation of the method.
 
-The next experiment is a recommendation, not a completed result. Nothing in this pilot establishes general improvement or authorizes publication/activation of a revised skill.
+The recommendation above is preserved as historical rationale. The authorized repeated follow-up is now complete at the linked report; it does not establish general improvement. No additional lane, publication, or activation is authorized by either report.

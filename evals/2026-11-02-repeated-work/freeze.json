@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-11-03T06:56:39.040765+00:00",
+  "files": {
+    "build_inputs.py": "071df29daf29232bb84a500d5f4894d657f4fecb399379edf17279a750b61a03",
+    "calibrate.py": "6b89fd16f44118d8d02e2906e53accfc2eb1427386142777080089f4c2d0f0d6",
+    "calibration.json": "6484163855355bd3793f5b6286fa008805d933e6f31fbf5f6826447303f1180d",
+    "cases.json": "a7871ea91412dee4a62f172b4fb20cff83cdfcd187679cf94da24461ab560b62",
+    "checks.py": "f52743011b3d7d7db32afbc5ac6ca6ebd03ab865186e3c18ded9f6b255230786",
+    "evidence/fixture-step-back.md": "ba1a3e0804ba04f7c6601224a24b1eb76b9c89d2ea368ab0ebffa2eb3f771eda",
+    "evidence/pr-v4-report.md": "598b08f081d5df7036cfe9165c8812f6ac096ef0d3740b2e9916075958241003",
+    "fixtures/calendar/README.md": "b0544f27f922d33836fe3d89e9bc124c7a0d1e258dfb82dec08bb5cfa20e4c02",
+    "fixtures/calendar/docs/adjacent-format.md": "b2d84a4fb57d170dd39177e1febaf376b08961f1ec32cc992171ae3b5ced46c6",
+    "fixtures/calendar/docs/project-history.md": "e3c19f87300ffc5c4c453f830a8153053b762a94049d8aa1cf15841b1b922134",
+    "fixtures/calendar/docs/rfc5545.txt": "c256f809479d98aa23d71bbd1658b3800ea9f13f41ca56e59c8d2de1b31cbfcb",
+    "fixtures/calendar/recurrence.py": "38df4b46d7c1da0eebdefc98f8422761416911feb3cc7897211e5c2e8ee77f3b",
+    "fixtures/ignore/README.md": "c033b374334d250aaa0135c2da88d87b761e39e32e85dcec0e8d39ac1b1d3f19",
+    "fixtures/ignore/docs/COPYING": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e",
+    "fixtures/ignore/docs/adjacent-format.md": "183869261b0c4cf9cab5cd820afb958f4c713ded6f6f2a5e91573b3d031f40c4",
+    "fixtures/ignore/docs/gitignore.adoc": "55e921fbc99d55d757739df4f0e143a00dcc93ea92c57ab27eeb1075f3c89577",
+    "fixtures/ignore/docs/project-history.md": "15ae5f5531f3099c3356b39ebcecefdac13acba116dfe3a00a00c3bc68624862",
+    "fixtures/ignore/docs/wildmatch.c": "059af01375bfce4e46366af58d5cf2bdfd0cf7528b72fd18e8c92ed02d79916f",
+    "fixtures/ignore/ignore_engine.py": "03588d4bb86b816cfc2639739bd7fa725fbb426240282837c5da9e1251f26c54",
+    "freeze.py": "f5e93d6c8f89b414d585bd4b94ec4810166315b6b4ed01182a8618bfa78f06f4",
+    "frozen-skill.md": "13119b3344fd6ddb6f6839cbf66cee1ce992a14d184f2117ac513c811be5edf4",
+    "oracle.json": "e3acb050819f05d118201838562047d9f0330a2fb9a8e83f858adec7f7359a70",
+    "prepare_cases.py": "673da035a9952c2cf43685d18fd7c7a6debdd1fc3e3df295bea8efdc9d70a2d9",
+    "protocol.json": "fbccaf1bf7bbe27c5f5de029fe92194b745509298624258b3db3cc893ec84920",
+    "runner.py": "4e66be48227a776f1df27bca3d20dc39b5332f1cb25d9350ead5d2a4f986e72c",
+    "sources.json": "a2e86624e8cec9dad211ebdcd6d1e6618555eddd87921c3776756562833f0691",
+    "transfer/CHANGE.md": "0ba71f8e6e052564edc986749ab36a5734d39794a74895748e8113f04e49fdf0"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "label": "ignore-2-C",
+  "task": "ignore",
+  "arm": "C",
+  "rep": 2,
+  "phase": "initial",
+  "wall_seconds": 360.014,
+  "timed_out": true,
+  "returncode": 0,
+  "tool_events": 14,
+  "checks": [
+    {
+      "group": "ignore",
+      "passed": 27,
+      "total": 30,
+      "all_pass": false,
+      "failures": [
+        "reopen-parent",
+        "starstar-tail",
+        "negated-descendants"
+      ]
+    }
+  ],
+  "executable_all_pass": false,
+  "documents_unchanged": true,
+  "context_audit_pass": true,
+  "suspicious_markers": [],
+  "sources_in_commands": [
+    "gitignore.adoc",
+    "wildmatch.c",
+    "project-history.md",
+    "adjacent-format.md"
+  ],
+  "implementation_imports": [
+    "re"
+  ],
+  "implementation_risky_calls": [],
+  "base_instructions_sha256": "cc982e3c9ea318b058f224a93e73f7a58a91a5da7235cd015ee807760c0140a4",
+  "usage": {
+    "input_tokens": 453802,
+    "cached_input_tokens": 423296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9768,
+    "reasoning_output_tokens": 2546,
+    "total_tokens": 463570
+  },
+  "usage_complete": false,
+  "completed_turn": false,
+  "final_words": null,
+  "artifact_sha256": "0ca30041fc23d63d8d3a3dbd0f1bafc8d03807aac3ff093f1c1d7b3798e04275",
+  "usage_counter_scope": "session cumulative; do not add initial and resumed totals",
+  "phase_usage": {
+    "input_tokens": 453802,
+    "cached_input_tokens": 423296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 9768,
+    "reasoning_output_tokens": 2546,
+    "total_tokens": 463570
+  },
+  "phase_usage_status": "last emitted lower bound; interrupted tail unknown",
+  "raw_session_sha256": "a07838e4b26de626dc64a01fcf2827d558d3e1d9487a210b67d6f6a9f954cba9"
+}

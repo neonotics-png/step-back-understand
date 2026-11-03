@@ -1,0 +1,14 @@
+runs/
+calibration/
+__pycache__/
+*.log
+*-events.jsonl
+*-stderr.txt
+smoke-meta.json
+*.config.txt
+audit-progress.txt
+
+# Preserve raw attempts and local audit indexes without versioning them.
+/attempts/
+/local-audit/
+/raw-evidence-manifest.local.json
