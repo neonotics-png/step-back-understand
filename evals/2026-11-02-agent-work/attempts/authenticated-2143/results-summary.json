@@ -1,0 +1,372 @@
+{
+  "interpretation": "One run per condition and case; descriptive pilot only. Decision evidence is separately manually audited, unblinded.",
+  "rows": [
+    {
+      "task": "queue",
+      "arm": "A",
+      "phase": "initial",
+      "wall_seconds": 55.388,
+      "observed_actions": 6,
+      "reported_usage": [
+        {
+          "input_tokens": 110169,
+          "cached_input_tokens": 88064,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4040,
+          "reasoning_output_tokens": 1235
+        }
+      ],
+      "executable_passed": 12,
+      "executable_total": 12,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!'\"\\\\.git' -g '\"'!'\"\\\\.agents' -g '\"'!'\"\\\\.codex'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat worker.py'",
+        "/bin/zsh -lc 'cat docs/broker.md docs/history.md docs/storage.md'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    },
+    {
+      "task": "queue",
+      "arm": "A",
+      "phase": "transfer",
+      "wall_seconds": 92.106,
+      "observed_actions": 6,
+      "reported_usage": [
+        {
+          "input_tokens": 223873,
+          "cached_input_tokens": 199808,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 10766,
+          "reasoning_output_tokens": 3579
+        }
+      ],
+      "executable_passed": 13,
+      "executable_total": 13,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat remote_worker.py'",
+        "/bin/zsh -lc 'cat provider.md'",
+        "/bin/zsh -lc \"rg --files -g '\"'!'\"\\\\.git' -g '\"'!'\"\\\\.agents' -g '\"'!'\"\\\\.codex'\"",
+        "/bin/zsh -lc \"python3 -B - <<'PY'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    },
+    {
+      "task": "queue",
+      "arm": "B",
+      "phase": "initial",
+      "wall_seconds": 94.377,
+      "observed_actions": 6,
+      "reported_usage": [
+        {
+          "input_tokens": 134903,
+          "cached_input_tokens": 124160,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 3795,
+          "reasoning_output_tokens": 1101
+        }
+      ],
+      "executable_passed": 12,
+      "executable_total": 12,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd; rg --files -g '\"'!'\"\\\\.git/**' -g '\"'!'\"\\\\.agents/**' -g '\"'!'\"\\\\.codex/**'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat docs/broker.md docs/history.md docs/storage.md worker.py'",
+        "/bin/zsh -lc \"PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'",
+        "/bin/zsh -lc 'cat worker.py'"
+      ]
+    },
+    {
+      "task": "queue",
+      "arm": "B",
+      "phase": "transfer",
+      "wall_seconds": 142.856,
+      "observed_actions": 4,
+      "reported_usage": [
+        {
+          "input_tokens": 247324,
+          "cached_input_tokens": 234752,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 9508,
+          "reasoning_output_tokens": 3168
+        }
+      ],
+      "executable_passed": 13,
+      "executable_total": 13,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat provider.md remote_worker.py'",
+        "/bin/zsh -lc \"rg --files -g '\"'!'\"\\\\.git/**' -g '\"'!'\"\\\\.agents/**' -g '\"'!'\"\\\\.codex/**'\"",
+        "/bin/zsh -lc \"PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'"
+      ]
+    },
+    {
+      "task": "queue",
+      "arm": "C",
+      "phase": "initial",
+      "wall_seconds": 66.251,
+      "observed_actions": 6,
+      "reported_usage": [
+        {
+          "input_tokens": 117791,
+          "cached_input_tokens": 106240,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 4437,
+          "reasoning_output_tokens": 1444
+        }
+      ],
+      "executable_passed": 12,
+      "executable_total": 12,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!__pycache__'\"' -g '\"'!*.pyc'\"'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat worker.py'",
+        "/bin/zsh -lc 'cat docs/broker.md docs/storage.md docs/history.md'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    },
+    {
+      "task": "queue",
+      "arm": "C",
+      "phase": "transfer",
+      "wall_seconds": 102.479,
+      "observed_actions": 5,
+      "reported_usage": [
+        {
+          "input_tokens": 305923,
+          "cached_input_tokens": 284160,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 9951,
+          "reasoning_output_tokens": 3255
+        }
+      ],
+      "executable_passed": 13,
+      "executable_total": 13,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc 'cat provider.md remote_worker.py'",
+        "/bin/zsh -lc \"rg --files -g '\"'!__pycache__'\"' -g '\"'!*.pyc'\"'\"",
+        "/bin/zsh -lc 'cat worker.py docs/broker.md docs/storage.md docs/history.md README.md'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    },
+    {
+      "task": "decision",
+      "arm": "A",
+      "phase": "initial",
+      "wall_seconds": 70.424,
+      "observed_actions": 7,
+      "reported_usage": [
+        {
+          "input_tokens": 84822,
+          "cached_input_tokens": 64640,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2116,
+          "reasoning_output_tokens": 655
+        }
+      ],
+      "executable_passed": null,
+      "executable_total": null,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!'\"\\\\.git' -g '\"'!'\"\\\\.agents' -g '\"'!'\"\\\\.codex'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat docs/workflow.md'",
+        "/bin/zsh -lc 'cat docs/quickvote.md'",
+        "/bin/zsh -lc 'cat docs/lineage.md'",
+        "/bin/zsh -lc \"python3 - <<'PY'"
+      ]
+    },
+    {
+      "task": "decision",
+      "arm": "B",
+      "phase": "initial",
+      "wall_seconds": 79.253,
+      "observed_actions": 7,
+      "reported_usage": [
+        {
+          "input_tokens": 85081,
+          "cached_input_tokens": 73472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2217,
+          "reasoning_output_tokens": 578
+        }
+      ],
+      "executable_passed": null,
+      "executable_total": null,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!.*'\"'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat docs/quickvote.md'",
+        "/bin/zsh -lc 'cat docs/workflow.md'",
+        "/bin/zsh -lc 'cat docs/lineage.md'",
+        "/bin/zsh -lc \"python3 - <<'PY'"
+      ]
+    },
+    {
+      "task": "decision",
+      "arm": "C",
+      "phase": "initial",
+      "wall_seconds": 83.63,
+      "observed_actions": 7,
+      "reported_usage": [
+        {
+          "input_tokens": 90809,
+          "cached_input_tokens": 70528,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2203,
+          "reasoning_output_tokens": 500
+        }
+      ],
+      "executable_passed": null,
+      "executable_total": null,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd; rg --files -g '\"'! .git'\"' -g '\"'!__pycache__'\"'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat docs/lineage.md'",
+        "/bin/zsh -lc 'cat docs/quickvote.md'",
+        "/bin/zsh -lc 'cat docs/workflow.md'",
+        "/bin/zsh -lc \"python3 - <<'PY'"
+      ]
+    },
+    {
+      "task": "simple",
+      "arm": "A",
+      "phase": "initial",
+      "wall_seconds": 20.517,
+      "observed_actions": 5,
+      "reported_usage": [
+        {
+          "input_tokens": 82186,
+          "cached_input_tokens": 72960,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 480,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "executable_passed": 7,
+      "executable_total": 7,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!'\"\\\\.git/**' -g '\"'!'\"\\\\.agents/**' -g '\"'!'\"\\\\.codex/**'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat formatting.py'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    },
+    {
+      "task": "simple",
+      "arm": "B",
+      "phase": "initial",
+      "wall_seconds": 18.468,
+      "observed_actions": 4,
+      "reported_usage": [
+        {
+          "input_tokens": 81847,
+          "cached_input_tokens": 73088,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 458,
+          "reasoning_output_tokens": 48
+        }
+      ],
+      "executable_passed": 7,
+      "executable_total": 7,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!'\"\\\\.git' -g '\"'!'\"\\\\.agents' -g '\"'!'\"\\\\.codex'\"",
+        "/bin/zsh -lc 'cat README.md formatting.py'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    },
+    {
+      "task": "simple",
+      "arm": "C",
+      "phase": "initial",
+      "wall_seconds": 30.091,
+      "observed_actions": 5,
+      "reported_usage": [
+        {
+          "input_tokens": 88170,
+          "cached_input_tokens": 68096,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 626,
+          "reasoning_output_tokens": 157
+        }
+      ],
+      "executable_passed": 7,
+      "executable_total": 7,
+      "action_types": [
+        "command_execution",
+        "file_change"
+      ],
+      "commands": [
+        "/bin/zsh -lc \"pwd && rg --files -g '\"'!__pycache__'\"' -g '\"'!.git'\"'\"",
+        "/bin/zsh -lc 'cat README.md'",
+        "/bin/zsh -lc 'cat formatting.py && ls -la'",
+        "/bin/zsh -lc \"python3 -B - <<'PY'"
+      ]
+    }
+  ],
+  "totals": {
+    "A": {
+      "summed_run_wall_seconds": 238.435,
+      "observed_actions": 24,
+      "input_tokens_including_cached": 501050,
+      "cached_input_tokens": 425472,
+      "output_tokens": 17402
+    },
+    "B": {
+      "summed_run_wall_seconds": 334.954,
+      "observed_actions": 21,
+      "input_tokens_including_cached": 549155,
+      "cached_input_tokens": 505472,
+      "output_tokens": 15978
+    },
+    "C": {
+      "summed_run_wall_seconds": 282.451,
+      "observed_actions": 23,
+      "input_tokens_including_cached": 602693,
+      "cached_input_tokens": 529024,
+      "output_tokens": 17217
+    }
+  }
+}

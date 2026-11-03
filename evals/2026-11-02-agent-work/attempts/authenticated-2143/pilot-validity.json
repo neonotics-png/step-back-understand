@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-03T05:44:02.092191+00:00",
+  "phase": "initial paired pilot",
+  "arms": [
+    "A",
+    "C"
+  ],
+  "frozen_input_hashes_match": true,
+  "documents_preserved": true,
+  "observed_read_scope": "Task README, worker.py, docs/broker.md, docs/storage.md and docs/history.md only. Both arms read the same corpus.",
+  "observed_mutation_scope": "Each task worker.py plus task-local verification databases; no file deletions observed.",
+  "unexpected_tools": false,
+  "checks": {
+    "A": "12/12",
+    "C": "12/12"
+  },
+  "decision": "Valid narrow pilot; proceed to held-out continuation without feedback on evaluator results.",
+  "limitations": [
+    "Parent evaluator is not blind.",
+    "Synthetic corpus directly explains the relevant mechanisms; possible ceiling effect.",
+    "Frozen skill contains a queue-delivery example, so this queue task is close to a skill example, not strong out-of-domain evidence.",
+    "Parallel wall times and cache-dependent token usage are descriptive, not stable cost estimates.",
+    "No production/provider/device proof."
+  ]
+}

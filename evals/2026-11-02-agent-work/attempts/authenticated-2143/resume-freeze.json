@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-11-03T05:41:30.582748+00:00",
+  "change": "Only output/work namespaces changed; original runner, prompts, fixtures, skill, checks, model and budgets unchanged. Normal user-authorized device login restored standalone authentication. Prior failed attempts preserved.",
+  "runner_sha256": "541a376f5048c05512f98e0b37754824101b7ea0e1c95b9c59c8801fe2751369",
+  "wrapper_sha256": "4d2e718818ef079a8af26b379826c2fc7793ff68716952b96ef1f75444a0fd37",
+  "smoke": "codex exec gpt-6-astra ultra returned AUTH_SMOKE_OK, exit 0, 2026-11-02; no credential data recorded"
+}
