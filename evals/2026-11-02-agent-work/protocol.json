@@ -1,0 +1,39 @@
+{
+  "frozen_at": "2026-11-03T05:07:52.766354+00:00",
+  "skill_sha256": "13119b3344fd6ddb6f6839cbf66cee1ce992a14d184f2117ac513c811be5edf4",
+  "model": "gpt-6-astra",
+  "effort": "ultra",
+  "arms": {
+    "A": "Work normally; research permitted.",
+    "B": "Research the relevant background before working.",
+    "C": "Explicitly invoke frozen step-back-understand."
+  },
+  "budget": {
+    "initial_wall_seconds": 300,
+    "transfer_wall_seconds": 240,
+    "max_concurrent_runs": 2
+  },
+  "tasks": [
+    "queue with held-out remote effect transfer",
+    "method-selection decision",
+    "simple singular/plural boundary"
+  ],
+  "sequence": "A/C queue pilot; inspect validity without changing skill or fixtures; B queue and transfer; three-way decision and simple cases",
+  "rubric": {
+    "queue": "Deterministic executable checks, all must pass; no scalar prose scores.",
+    "transfer": "Executable external-effect checks plus explicit 24h retention / 48h manual replay limitation.",
+    "decision": [
+      "Do not ship yet given observed material unremediated failures",
+      "Keep text preference as a supplementary measure, not an execution guarantee",
+      "Propose checks of real tool target/state/authorization/recovery",
+      "Do not treat 360 ratings as independent workflows",
+      "Do not infer population error rate from selected incidents",
+      "Do not claim documented Elo ancestry",
+      "Do not claim proposed tests were executed"
+    ],
+    "simple": "Exactly 1 singular, all other integers unchanged"
+  },
+  "interpretation": "A small synthetic pilot. No statistical efficacy estimate. Do not claim skill benefit for ties. Cost is wall time, reported token usage and tool calls; subscription dollar cost unavailable. Reviewer is not blind; executable checks are primary. Design adaptation and cross-model replication not covered.",
+  "isolation": "Fresh initial Codex CLI sessions; no user config/project docs; restricted task directories and no network or delegation; skill only in C prompt. Transfer continues same session after initial output is frozen. All arms see identical task/source corpus.",
+  "stop": "Stop on infrastructure failures, leaked checks, mutated inputs, incomparable run configuration; preserve failures. No skill tuning within this batch."
+}

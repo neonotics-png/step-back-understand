@@ -1,0 +1,3 @@
+# Design record
+The predecessor drained a process-local list once per startup. Receipt identity used to be sufficient only because there was no redelivery. Relay v2 introduced leases and a durable producer operation identity so workers could retry after disconnects.
+Credits were deliberately stored in the same embedded database as worker state, instead of being sent to a remote service. This makes local atomic bookkeeping possible. Original implementation omitted durable retry tracking. This record explains actual composition and constraints, not a claim of descent from any famous queue system.

@@ -1,0 +1,5 @@
+runs/
+check-data/
+calibration/
+*-job.log
+__pycache__/

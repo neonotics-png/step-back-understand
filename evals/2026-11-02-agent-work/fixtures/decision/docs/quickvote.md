@@ -1,0 +1,3 @@
+# QuickVote v1: original method note
+QuickVote collects blinded pairwise human preferences on final text answers to open-ended questions. It estimates the preference win rate under that prompt and judge population. Ties are retained. Randomized answer positions reduce position bias. It was designed for conversational helpfulness, not tool execution.
+The original trial used 120 prompts, one answer per candidate per prompt, and three ratings per pair. Ratings are clustered by prompt and answer; treating all ratings as independent trials overstates precision. The original method does not inspect tool traces, persisted state, permission boundaries, or recovery.

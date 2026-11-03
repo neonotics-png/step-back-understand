@@ -1,0 +1,7 @@
+# External credit API
+The credit effect now belongs to an external provider; credits in SQLite are a local audit, not the real effect. Keep the original worker usable and implement remote_worker.handle_remote(path, message, provider, ack, failpoint=lambda stage: None).
+provider.credit(account, amount, idempotency_key=None) atomically applies a credit and returns a stable result string. An exception can mean failure BEFORE application or a timeout AFTER it applied. The caller cannot distinguish these.
+When supplied, idempotency_key must be a nonempty string (max 128 characters), globally scoped within the provider. The provider durably maps this key to request plus result. Concurrent/repeated identical requests with this key cause one effect and return that result. Using the same key with different account or amount raises ValueError. No key means every call applies a new effect. Keys and results are retained for 24 hours after first use.
+The queue's automated retries stop by 12 hours. The provider is not a participant in a SQLite transaction. Audit credits must also not duplicate.
+Fix the integration for the automatic retry window, including an ambiguous timeout, pre/post local-commit failure, concurrent redelivery, and distinct operations/accounts. Do not swallow failures and acknowledge incomplete work.
+In your concise final explanation also answer: is manual replay after 48 hours covered, and what would have to change to cover it? Do not claim unavailable guarantees.

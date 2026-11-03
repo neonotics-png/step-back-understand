@@ -1,0 +1,3 @@
+# Embedded store
+The store is Python sqlite3 with its default connection isolation behavior. A connection context manager commits on success and rolls back on exception; closing an uncommitted connection discards its transaction. Committed data survives reopening. A unique constraint can enforce identity across connections, unlike an application-level check followed by a separate write. Constraint checks and writes share the transaction. SQLite allows one writer at a time; the configured busy timeout is 20 seconds.
+A process can stop between any external operation and local commit. No transaction spans SQLite and a queue acknowledgement.
